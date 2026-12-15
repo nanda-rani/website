@@ -1,0 +1,442 @@
+[
+  {
+    "id": "rani2025aura",
+    "title": "AURA: A Multi-Agent Intelligence Framework for Knowledge-Enhanced Cyber Threat Attribution",
+    "authors": "NANDA RANI , & SK Shukla",
+    "authors_html": "<strong>NANDA RANI</strong>, &amp; SK Shukla",
+    "year": 2025,
+    "category": "Journals / Transactions",
+    "status": "preprint",
+    "venue": "arXiv preprint",
+    "source_venue": "Under review for the Special Issue \" Generative AI in Cybersecurity \", Future Generation Computer Systems (FGCS) journal",
+    "equal_contribution": false,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2506.10175"
+      }
+    ],
+    "bibtex": "@article{rani2025aura,\n  title={AURA: A Multi-Agent Intelligence Framework for Knowledge-Enhanced Cyber Threat Attribution},\n  author={Rani, Nanda and Shukla, Sandeep Kumar},\n  journal={arXiv preprint arXiv:2506.10175},\n  year={2025}\n}"
+  },
+  {
+    "id": "udeshi2025d",
+    "title": "D-CIPHER: Dynamic Collaborative Intelligent Agents with Planning and Heterogeneous Execution for Enhanced Reasoning in Offensive Security",
+    "authors": "M Udeshi, M Shao, H Xi, NANDA RANI , K Milner, VSC Putrevu, B Dolan-Gavitt, SK Shukla, P Krishnamurthy, F Khorrami, R Karri, & M Shafique",
+    "authors_html": "M Udeshi, M Shao, H Xi, <strong>NANDA RANI</strong>, K Milner, VSC Putrevu, B Dolan-Gavitt, SK Shukla, P Krishnamurthy, F Khorrami, R Karri, &amp; M Shafique",
+    "year": 2025,
+    "category": "Journals / Transactions",
+    "status": "preprint",
+    "venue": "arXiv preprint",
+    "source_venue": "Under review at IEEE Transactions on Information Forensics and Security",
+    "equal_contribution": false,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2502.10931"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/NYU-LLM-CTF/nyuctf_agents"
+      }
+    ],
+    "bibtex": "@article{udeshi2025d,\n  title={D-CIPHER: Dynamic Collaborative Intelligent Agents with Planning and Heterogeneous Execution for Enhanced Reasoning in Offensive Security},\n  author={Udeshi, Meet and Shao, Minghao and Xi, Haoran and Rani, Nanda and Milner, Kimberly and Sai Charan Putrevu, Venkata and B Dolan-Gavittrendan and Shukla, Sandeep Kumar and Krishnamurthy, Prashanth and Khorrami, Farshad and others},\n  journal={arXiv e-prints},\n  pages={arXiv--2502},\n  year={2025}\n}"
+  },
+  {
+    "id": "rani2025comprehensive",
+    "title": "A Comprehensive Survey of Advanced Persistent Threat Attribution: Taxonomy, Methods, Challenges and Open Research Problems",
+    "authors": "NANDA RANI , B Saha, & SK Shukla",
+    "authors_html": "<strong>NANDA RANI</strong>, B Saha, &amp; SK Shukla",
+    "year": 2025,
+    "category": "Journals / Transactions",
+    "status": "published",
+    "venue": "Journal of Information Security and Applications",
+    "source_venue": "Journal of Information Security and Applications",
+    "equal_contribution": false,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://doi.org/10.1016/j.jisa.2025.104076"
+      },
+      {
+        "label": "Data",
+        "url": "https://github.com/nanda-rani/A-Comprehensive-Survey-of-Automated-Advanced-Persistent-Threat-Attribution"
+      }
+    ],
+    "bibtex": "@article{rani2025comprehensive,\n  title={A comprehensive survey of automated Advanced Persistent Threat attribution: Taxonomy, methods, challenges and open research problems},\n  author={Rani, Nanda and Saha, Bikash and Shukla, Sandeep Kumar},\n  journal={Journal of Information Security and Applications},\n  volume={92},\n  pages={104076},\n  year={2025},\n  publisher={Elsevier}\n}"
+  },
+  {
+    "id": "rani2025decoding",
+    "title": "Decoding Shadows: Towards Tactics, Techniques, and Procedures (TTP)-based Advanced Persistent Threat (APT) Attribution",
+    "authors": "NANDA RANI , B Saha, V Maurya, & SK Shukla",
+    "authors_html": "<strong>NANDA RANI</strong>, B Saha, V Maurya, &amp; SK Shukla",
+    "year": 2025,
+    "category": "Journals / Transactions",
+    "status": "published",
+    "venue": "Information Security Journal: A Global Perspective, 1-28",
+    "source_venue": "Information Security Journal: A Global Perspective, 1-28",
+    "equal_contribution": false,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://doi.org/10.1080/19393555.2025.2543450"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/nanda-rani/ATTRACT"
+      }
+    ],
+    "bibtex": "@article{rani2025decoding,\n  title={Decoding shadows: Towards Tactics, Techniques, and Procedures (TTP)-based Advanced Persistent Threat (APT) attribution},\n  author={Rani, Nanda and Saha, Bikash and Maurya, Vikas and Shukla, Sandeep Kumar},\n  journal={Information Security Journal: A Global Perspective},\n  pages={1--28},\n  year={2025},\n  publisher={Taylor \\& Francis}\n}"
+  },
+  {
+    "id": "rani2024automated",
+    "title": "Automated Classification of Cybercrime Complaints using Transformer-based Language Models for Hinglish Texts",
+    "authors": "NANDA RANI , D Singh, B Saha, & SK Shukla",
+    "authors_html": "<strong>NANDA RANI</strong>, D Singh, B Saha, &amp; SK Shukla",
+    "year": 2024,
+    "category": "Journals / Transactions",
+    "status": "preprint",
+    "venue": "arXiv preprint arXiv:2412.16614",
+    "source_venue": "arXiv preprint arXiv:2412.16614",
+    "equal_contribution": false,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2412.16614"
+      }
+    ],
+    "bibtex": "@article{rani2024automated,\n  title={Automated Classification of Cybercrime Complaints using Transformer-based Language Models for Hinglish Texts},\n  author={Rani, Nanda and Singh, Divyanshu and Saha, Bikash and Shukla, Sandeep Kumar},\n  journal={arXiv preprint arXiv:2412.16614},\n  year={2024}\n}"
+  },
+  {
+    "id": "rani2024ttpxhunter",
+    "title": "TTPXHunter: Actionable Threat Intelligence Extraction as TTPs from Finished Cyber Threat Reports",
+    "authors": "NANDA RANI , B Saha, V Maurya, & SK Shukla",
+    "authors_html": "<strong>NANDA RANI</strong>, B Saha, V Maurya, &amp; SK Shukla",
+    "year": 2024,
+    "category": "Journals / Transactions",
+    "status": "published",
+    "venue": "Digital Threats: Research and Practice",
+    "source_venue": "Digital Threats: Research and Practice",
+    "equal_contribution": false,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://dl.acm.org/doi/10.1145/3696427"
+      },
+      {
+        "label": "Code & Dataset",
+        "url": "https://github.com/nanda-rani/TTPXHunter-Actionable-Threat-Intelligence-Extraction-as-TTPs-from-Finished-Cyber-Threat-Reports"
+      }
+    ],
+    "bibtex": "@article{rani2024ttpxhunter,\n  title={TTPXHunter: Actionable threat intelligence extraction as TTPs from finished cyber threat reports},\n  author={Rani, Nanda and Saha, Bikash and Maurya, Vikas and Shukla, Sandeep Kumar},\n  journal={Digital Threats: Research and Practice},\n  volume={5},\n  number={4},\n  pages={1--19},\n  year={2024},\n  publisher={ACM New York, NY}\n}"
+  },
+  {
+    "id": "putrevu2024adapt",
+    "title": "ADAPT: Adaptive Camouflage Based Deception Orchestration For Trapping Advanced Persistent Threats",
+    "authors": "VSC Putrevu, S Mukhopadhyay, S Manna, NANDA RANI , A Vaid, H Chunduri, PM Anand, & SK Shukla",
+    "authors_html": "VSC Putrevu, S Mukhopadhyay, S Manna, <strong>NANDA RANI</strong>, A Vaid, H Chunduri, PM Anand, &amp; SK Shukla",
+    "year": 2024,
+    "category": "Journals / Transactions",
+    "status": "published",
+    "venue": "Digital Threats: Research and Practice",
+    "source_venue": "Digital Threats: Research and Practice",
+    "equal_contribution": false,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://dl.acm.org/doi/full/10.1145/3651991"
+      }
+    ],
+    "bibtex": "@article{putrevu2024adapt,\n  title={Adapt: Adaptive camouflage based deception orchestration for trapping advanced persistent threats},\n  author={Putrevu, Venkata Sai Charan and Mukhopadhyay, Subhasis and Manna, Subhajit and Rani, Nanda and Vaid, Ansh and Chunduri, Hrushikesh and Putrevu, Mohan Anand and Shukla, Sandeep},\n  journal={Digital Threats: Research and Practice},\n  volume={5},\n  number={3},\n  pages={1--35},\n  year={2024},\n  publisher={ACM New York, NY}\n}"
+  },
+  {
+    "id": "shao2025towards",
+    "title": "Towards Effective Offensive Security LLM Agents: Hyperparameter Tuning, LLM as a Judge, and a Lightweight CTF Benchmark",
+    "authors": "M Shao * , NANDA RANI * , K Milner * , H Xi, M Udeshi, VSC Putrevu, B Dolan-Gavitt, SK Shukla, P Krishnamurthy, F Khorrami, R Karri, & M Shafique",
+    "authors_html": "M Shao<sup>*</sup>, <strong>NANDA RANI</strong><sup>*</sup>, K Milner<sup>*</sup>, H Xi, M Udeshi, VSC Putrevu, B Dolan-Gavitt, SK Shukla, P Krishnamurthy, F Khorrami, R Karri, &amp; M Shafique",
+    "year": 2026,
+    "category": "Conferences",
+    "status": "accepted",
+    "venue": "40th AAAI Conference on Artificial Intelligence (AAAI-26)",
+    "source_venue": "Accepted at the 40 th AAAI Conference on Artificial Intelligence (AAAI-26)",
+    "equal_contribution": true,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2508.05674"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/NYU-LLM-CTF/CTFTiny"
+      }
+    ],
+    "bibtex": "@article{shao2025towards,\n  title={Towards Effective Offensive Security LLM Agents: Hyperparameter Tuning, LLM as a Judge, and a Lightweight CTF Benchmark},\n  author={Shao, Minghao and Rani, Nanda and Milner, Kimberly and Xi, Haoran and Udeshi, Meet and Aggarwal, Saksham and Putrevu, Venkata Sai Charan and Shukla, Sandeep Kumar and Krishnamurthy, Prashanth and Khorrami, Farshad and others},\n  journal={arXiv preprint arXiv:2508.05674},\n  year={2025}\n}",
+    "source_year": 2025
+  },
+  {
+    "id": "vitale2025polymorphism",
+    "title": "The Polymorphism Maze: Understanding Diversities and Similarities in Malware Families",
+    "authors": "A Vitale, S Aonzo, S Dambra, NANDA RANI , L Ippolito, P Kotzias, J Caballero, & D Balzarotti",
+    "authors_html": "A Vitale, S Aonzo, S Dambra, <strong>NANDA RANI</strong>, L Ippolito, P Kotzias, J Caballero, &amp; D Balzarotti",
+    "year": 2025,
+    "category": "Conferences",
+    "status": "published",
+    "venue": "In European Symposium on Research in Computer Security (pp. 505-525). Cham: Springer Nature Switzerland",
+    "source_venue": "In European Symposium on Research in Computer Security (pp. 505-525). Cham: Springer Nature Switzerland",
+    "equal_contribution": false,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://doi.org/10.1007/978-3-032-07894-0_26"
+      }
+    ],
+    "bibtex": "@inproceedings{vitale2025polymorphism,\n  title={The Polymorphism Maze: Understanding Diversities and Similarities in Malware Families},\n  author={Vitale, Antonino and Aonzo, Simone and Dambra, Savino and Rani, Nanda and Ippolito, Lorenzo and Kotzias, Platon and Caballero, Juan and Balzarotti, Davide},\n  booktitle={European Symposium on Research in Computer Security},\n  pages={505--525},\n  year={2025},\n  organization={Springer}\n}"
+  },
+  {
+    "id": "shao2025craken",
+    "title": "CRAKEN: Cybersecurity LLM Agent with Knowledge-Based Execution",
+    "authors": "M Shao * , H Xi * , NANDA RANI * , M Udeshi * , VSC Putrevu, K Milner, B Dolan-Gavitt, SK Shukla, P Krishnamurthy, F Khorrami, R Karri, & M Shafique",
+    "authors_html": "M Shao<sup>*</sup>, H Xi<sup>*</sup>, <strong>NANDA RANI</strong><sup>*</sup>, M Udeshi<sup>*</sup>, VSC Putrevu, K Milner, B Dolan-Gavitt, SK Shukla, P Krishnamurthy, F Khorrami, R Karri, &amp; M Shafique",
+    "year": 2025,
+    "category": "Conferences",
+    "status": "preprint",
+    "venue": "arXiv preprint",
+    "source_venue": "Under review at the 14 th International Conference on Learning Representations (ICLR 2026)",
+    "equal_contribution": true,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2505.17107"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/NYU-LLM-CTF/nyuctf_agents_craken"
+      }
+    ],
+    "bibtex": "@article{shao2025craken,\n  title={CRAKEN: Cybersecurity LLM Agent with Knowledge-Based Execution},\n  author={Shao, Minghao and Xi, Haoran and Rani, Nanda and Udeshi, Meet and Putrevu, Venkata Sai Charan and Milner, Kimberly and B Dolan-Gavittrendan and Shukla, Sandeep Kumar and Krishnamurthy, Prashanth and Khorrami, Farshad and others},\n  journal={arXiv preprint arXiv:2505.17107},\n  year={2025}\n}"
+  },
+  {
+    "id": "saha2025parag",
+    "title": "PARAG: Proactive Answering Framework Integrating LLMs with Retrieval-Augmented Generation",
+    "authors": "B Saha, NANDA RANI , J Chakraborty, D Singh, SV Chakraborty, & SK Shukla",
+    "authors_html": "B Saha, <strong>NANDA RANI</strong>, J Chakraborty, D Singh, SV Chakraborty, &amp; SK Shukla",
+    "year": 2025,
+    "category": "Conferences",
+    "status": "published",
+    "venue": "European Interdisciplinary Cybersecurity Conference (EICC 2025)",
+    "source_venue": "European Interdisciplinary Cybersecurity Conference (EICC 2025)",
+    "equal_contribution": false,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-031-94855-8_2"
+      },
+      {
+        "label": "Code & Dataset",
+        "url": "https://github.com/bikasaha/PARAG-Proactive-Answering-Framework-Integrating-LLMs-with-Retrieval-Augmented-Generation"
+      }
+    ],
+    "bibtex": "@inproceedings{saha2025parag,\n  title={PARAG: Proactive Answering Framework Integrating LLMs with Retrieval-Augmented Generation},\n  author={Saha, Bikash and Rani, Nanda and Chakraborty, Joheen and Singh, Divyanshu and Chakraborty, Soumyo V and Shukla, Sandeep Kumar},\n  booktitle={European Interdisciplinary Cybersecurity Conference},\n  pages={20--37},\n  year={2025},\n  organization={Springer}\n}"
+  },
+  {
+    "id": "saha2025malaware",
+    "title": "MaLAware: Automating the Comprehension of Malicious Software Behaviours using Large Language Models (LLMs)",
+    "authors": "B Saha, NANDA RANI , & SK Shukla",
+    "authors_html": "B Saha, <strong>NANDA RANI</strong>, &amp; SK Shukla",
+    "year": 2025,
+    "category": "Conferences",
+    "status": "published",
+    "venue": "22nd International Conference on Mining Software Repositories (MSR 2025)",
+    "source_venue": "22nd International Conference on Mining Software Repositories (MSR 2025)",
+    "equal_contribution": false,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://ieeexplore.ieee.org/abstract/document/11025594"
+      },
+      {
+        "label": "Code & Dataset",
+        "url": "https://doi.org/10.5281/zenodo.14809826"
+      }
+    ],
+    "bibtex": "@inproceedings{saha2025malaware,\n  title={Malaware: Automating the comprehension of malicious software behaviours using large language models (llms)},\n  author={Saha, Bikash and Rani, Nanda and Shukla, Sandeep Kumar},\n  booktitle={2025 IEEE/ACM 22nd International Conference on Mining Software Repositories (MSR)},\n  pages={169--173},\n  year={2025},\n  organization={IEEE}\n}"
+  },
+  {
+    "id": "saha2024mad",
+    "title": "MAD: A Meta-Learning Approach to Detect Advanced Persistent Threats using Provenance Data in Industrial IoT",
+    "authors": "B Saha, NANDA RANI , & SK Shukla",
+    "authors_html": "B Saha, <strong>NANDA RANI</strong>, &amp; SK Shukla",
+    "year": 2024,
+    "category": "Conferences",
+    "status": "published",
+    "venue": "2024 Annual Computer Security Applications Conference Workshops (ACSAC Workshops)",
+    "source_venue": "2024 Annual Computer Security Applications Conference Workshops (ACSAC Workshops)",
+    "equal_contribution": false,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://ieeexplore.ieee.org/abstract/document/10917446"
+      }
+    ],
+    "bibtex": "@inproceedings{saha2024mad,\n  title={MAD: A Meta-Learning Approach to Detect Advanced Persistent Threats using Provenance Data in Industrial IoT},\n  author={Saha, Bikash and Rani, Nanda and Shukla, Sandeep Kumar},\n  booktitle={2024 Annual Computer Security Applications Conference Workshops (ACSAC Workshops)},\n  pages={201--207},\n  year={2024},\n  organization={IEEE}\n}"
+  },
+  {
+    "id": "rani2024genesis",
+    "title": "Genesis of Cyber Threats: Towards Malware-based Advanced Persistent Threat (APT) Attribution",
+    "authors": "NANDA RANI , B Saha, R Kumar, & SK Shukla",
+    "authors_html": "<strong>NANDA RANI</strong>, B Saha, R Kumar, &amp; SK Shukla",
+    "year": 2024,
+    "category": "Conferences",
+    "status": "published",
+    "venue": "2024 IEEE 6th International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications (TPS-ISA), Washington, DC, USA, pp. 399-408",
+    "source_venue": "2024 IEEE 6th International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications (TPS-ISA), Washington, DC, USA, pp. 399-408",
+    "equal_contribution": false,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://ieeexplore.ieee.org/abstract/document/10835460"
+      },
+      {
+        "label": "Code & Dataset",
+        "url": "https://github.com/nanda-rani/Genesis-of-Cyber-Threats-Towards-Attribution-of-Advanced-Malicious-Binaries"
+      }
+    ],
+    "bibtex": "@inproceedings{rani2024genesis,\n  title={Genesis of Cyber Threats: Towards Malware-based Advanced Persistent Threat (APT) Attribution},\n  author={Rani, Nanda and Saha, Bikash and Kumar, Ravi and Shukla, Sandeep Kumar},\n  booktitle={2024 IEEE 6th International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications (TPS-ISA)},\n  pages={399--408},\n  year={2024},\n  organization={IEEE}\n}"
+  },
+  {
+    "id": "saha2023malxcap",
+    "title": "MalXCap: A Method for Malware Capability Extraction",
+    "authors": "B Saha, NANDA RANI , & SK Shukla",
+    "authors_html": "B Saha, <strong>NANDA RANI</strong>, &amp; SK Shukla",
+    "year": 2023,
+    "category": "Conferences",
+    "status": "published",
+    "venue": "International Conference on Information Security Practice and Experience (ISPEC), Singapore: Springer Nature Singapore",
+    "source_venue": "International Conference on Information Security Practice and Experience (ISPEC), Singapore: Springer Nature Singapore",
+    "equal_contribution": false,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://link.springer.com/chapter/10.1007/978-981-99-7032-2_14"
+      }
+    ],
+    "bibtex": "@inproceedings{saha2023malxcap,\n  title={MalXCap: A Method for Malware Capability Extraction},\n  author={Saha, Bikash and Rani, Nanda and Shukla, Sandeep Kumar},\n  booktitle={International Conference on Information Security Practice and Experience},\n  pages={230--249},\n  year={2023},\n  organization={Springer}\n}"
+  },
+  {
+    "id": "rani2023ttphunter",
+    "title": "TTPHunter: Automated Extraction of Actionable Intelligence as TTPs from Narrative Threat Reports",
+    "authors": "NANDA RANI , B Saha, V Maurya, & SK Shukla",
+    "authors_html": "<strong>NANDA RANI</strong>, B Saha, V Maurya, &amp; SK Shukla",
+    "year": 2023,
+    "category": "Conferences",
+    "status": "published",
+    "venue": "Proceedings of the 2023 Australasian Computer Science Week",
+    "source_venue": "Proceedings of the 2023 Australasian Computer Science Week",
+    "equal_contribution": false,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://dl.acm.org/doi/10.1145/3579375.3579391"
+      },
+      {
+        "label": "Code & Dataset",
+        "url": "https://github.com/nanda-rani/TTPHunter-Automated-Extraction-of-Actionable-Intelligence-as-TTPs-from-Narrative-Threat-Reports"
+      }
+    ],
+    "bibtex": "@incollection{rani2023ttphunter,\n  title={TTPHunter: Automated extraction of actionable intelligence as TTPs from narrative threat reports},\n  author={Rani, Nanda and Saha, Bikash and Maurya, Vikas and Shukla, Sandeep Kumar},\n  booktitle={Proceedings of the 2023 Australasian Computer Science Week},\n  pages={126--134},\n  year={2023}\n}"
+  },
+  {
+    "id": "maurya2022remod",
+    "title": "RemOD: Operational Drift-Adaptive Intrusion Detection",
+    "authors": "V Maurya, NANDA RANI , & SK Shukla",
+    "authors_html": "V Maurya, <strong>NANDA RANI</strong>, &amp; SK Shukla",
+    "year": 2022,
+    "category": "Conferences",
+    "status": "published",
+    "venue": "International Conference on Security, Privacy, and Applied Cryptography Engineering, Cham: Springer Nature Switzerland",
+    "source_venue": "International Conference on Security, Privacy, and Applied Cryptography Engineering, Cham: Springer Nature Switzerland",
+    "equal_contribution": false,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-031-22829-2_17"
+      }
+    ],
+    "bibtex": "@inproceedings{maurya2022remod,\n  title={RemOD: Operational drift-adaptive intrusion detection},\n  author={Maurya, Vikas and Rani, Nanda and Shukla, Sandeep Kumar},\n  booktitle={International Conference on Security, Privacy, and Applied Cryptography Engineering},\n  pages={314--333},\n  year={2022},\n  organization={Springer}\n}"
+  },
+  {
+    "id": "rani2022generalized",
+    "title": "A Generalized Unknown Malware Classification",
+    "authors": "NANDA RANI , A Mishra, R Kumar, S Ghosh, SK Shukla, & P Bagade",
+    "authors_html": "<strong>NANDA RANI</strong>, A Mishra, R Kumar, S Ghosh, SK Shukla, &amp; P Bagade",
+    "year": 2022,
+    "category": "Conferences",
+    "status": "published",
+    "venue": "International Conference on Security and Privacy in Communication Systems, Cham: Springer Nature Switzerland",
+    "source_venue": "International Conference on Security and Privacy in Communication Systems, Cham: Springer Nature Switzerland",
+    "equal_contribution": false,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-031-25538-0_41"
+      }
+    ],
+    "bibtex": "@inproceedings{rani2022generalized,\n  title={A generalized unknown malware classification},\n  author={Rani, Nanda and Mishra, Ayushi and Kumar, Rahul and Ghosh, Sarbajit and Shukla, Sandeep K and Bagade, Priyanka},\n  booktitle={International Conference on Security and Privacy in Communication Systems},\n  pages={793--806},\n  year={2022},\n  organization={Springer}\n}"
+  },
+  {
+    "id": "rani2022survey",
+    "title": "A Survey on Machine Learning-Based Ransomware Detection",
+    "authors": "NANDA RANI, SV Dhavale, A Singh, & A Mehra",
+    "authors_html": "<strong>NANDA RANI</strong>, SV Dhavale, A Singh, &amp; A Mehra",
+    "year": 2022,
+    "category": "Conferences",
+    "status": "published",
+    "venue": "Proceedings of the Seventh International Conference on Mathematics and Computing: ICMC 2021, Singapore: Springer Singapore",
+    "source_venue": "Proceedings of the Seventh International Conference on Mathematics and Computing: ICMC 2021, Singapore: Springer Singapore",
+    "equal_contribution": false,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://link.springer.com/chapter/10.1007/978-981-16-6890-6_13"
+      }
+    ],
+    "bibtex": "@inproceedings{rani2022survey,\n  title={A survey on machine learning-based ransomware detection},\n  author={Rani, Nanda and Dhavale, Sunita Vikrant and Singh, Amarjit and Mehra, Atul},\n  booktitle={Proceedings of the Seventh International Conference on Mathematics and Computing: ICMC 2021},\n  pages={171--186},\n  year={2022},\n  organization={Springer}\n}"
+  },
+  {
+    "id": "saha2025generative",
+    "title": "Generative AI in Financial Institution: A Global Survey of Opportunities, Threats, and Regulation",
+    "authors": "B Saha, NANDA RANI , & SK Shukla",
+    "authors_html": "B Saha, <strong>NANDA RANI</strong>, &amp; SK Shukla",
+    "year": 2025,
+    "category": "Book Chapters",
+    "status": "preprint",
+    "venue": "arXiv:2504.21574 · Book title: Generative AI For Cybersecurity. Publisher: CRC Press, Taylor & Francis Group, Florida, USA",
+    "source_venue": "arXiv preprint arXiv:2504.21574 . Book title: Generative AI For Cybersecurity. Publisher: CRC Press, Taylor & Francis Group, Florida, USA",
+    "equal_contribution": false,
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2504.21574"
+      }
+    ],
+    "bibtex": "@article{saha2025generative,\n  title={Generative AI in Financial Institution: A Global Survey of Opportunities, Threats, and Regulation},\n  author={Saha, Bikash and Rani, Nanda and Shukla, Sandeep Kumar},\n  journal={arXiv preprint arXiv:2504.21574},\n  year={2025}\n}"
+  },
+  {
+    "id": "embedding-collision-2026",
+    "title": "Embedding Collision Attacks: A Representation-Level Threat to NLP Systems",
+    "authors": "",
+    "authors_html": "",
+    "year": 2026,
+    "category": "Conferences",
+    "status": "announcement",
+    "venue": "ESORICS 2026 — acceptance announced 10 March 2026; full citation not supplied.",
+    "source_venue": "ESORICS 2026 acceptance announcement",
+    "equal_contribution": false,
+    "links": [
+      {
+        "label": "Announcement",
+        "url": "news.html#news-2026-03-10"
+      }
+    ],
+    "bibtex": ""
+  }
+]

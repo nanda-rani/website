@@ -1,0 +1,73 @@
+[
+  {
+    "title": "Instructor",
+    "records": [
+      {
+        "date": "Nov 2024 - Apr 2025",
+        "html": "<strong>Cybersecurity Basics</strong><br/> <em>AL-Hafeez College, Veer Kunwar Singh University, Arrah</em>"
+      },
+      {
+        "date": "Jun 2024 - Nov 2024",
+        "html": "<strong>Python Programming</strong><br/> <em>AL-Hafeez College, Veer Kunwar Singh University, Arrah</em>"
+      },
+      {
+        "date": "Jul 2023 - Dec 2023",
+        "html": "<strong>CTPGDCS SI L1: Incident Response and Digital Forensics</strong><br/> <em>UP State Institute of Forensic Sciences, Lucknow</em>"
+      },
+      {
+        "date": "Jul 2023 - Dec 2023",
+        "html": "<strong>CTPGDCS SI L2: Network Security</strong><br/> <em>UP State Institute of Forensic Sciences, Lucknow</em>"
+      }
+    ]
+  },
+  {
+    "title": "Teaching Assistant",
+    "records": [
+      {
+        "date": "Mar 2025 - May 2025",
+        "html": "<strong>CS203: Mathematics for Computer Science - III</strong><br/> <em>IIT Kanpur</em>"
+      },
+      {
+        "date": "Jan 2025 - Mar 2025",
+        "html": "<strong>CS202: Mathematics for Computer Science - II</strong><br/> <em>IIT Kanpur</em>"
+      },
+      {
+        "date": "Jan 2024 - May 2024",
+        "html": "<strong>CS668: Practical Cyber Security for Cyber Security Practitioners</strong><br/> <em>IIT Kanpur</em>"
+      },
+      {
+        "date": "Jan 2023 - May 2023",
+        "html": "<strong>CS668: Practical Cyber Security for Cyber Security Practitioners</strong><br/> <em>IIT Kanpur</em>"
+      },
+      {
+        "date": "Aug 2022 - Nov 2022",
+        "html": "<strong>CS628: Computer System Security</strong><br/> <em>IIT Kanpur</em>"
+      },
+      {
+        "date": "Aug 2021 - Nov 2021",
+        "html": "<strong>ESC101: Fundamentals of Computing</strong><br/> <em>IIT Kanpur</em>"
+      }
+    ]
+  },
+  {
+    "title": "Training",
+    "records": [
+      {
+        "date": "Apr 27, 2025",
+        "html": "<strong>Identify &amp; Prepare: Threat Modeling, APT Groups</strong><br/> <em>C3iHub, IIT Kanpur</em>"
+      },
+      {
+        "date": "Feb 20, 2025",
+        "html": "<strong>Advanced Persistent Threats (APT): Study of Targeted Malware</strong><br/> <em>C3iHub, IIT Kanpur</em>"
+      },
+      {
+        "date": "Dec 2024 - Jan 2025",
+        "html": "<strong>Cyber Threats and Threat Intelligence Training</strong><br/> <em>Indian Army Personnel, Lucknow</em>"
+      },
+      {
+        "date": "2023",
+        "html": "<strong>Cybercrime Awareness: Protecting Yourself in the Digital Age</strong><br/> <em>AL-Hafeez College, Veer Kunwar Singh University, Ara</em>"
+      }
+    ]
+  }
+]

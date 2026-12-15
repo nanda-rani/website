@@ -1,1900 +1,505 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-    
-<script src="script.js"></script>
-
-
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nanda Rani | PhD Candidate</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nanda Rani | AI and Cybersecurity Research</title>
+  <meta name="description" content="Nanda Rani — research at the intersection of artificial intelligence and cybersecurity.">
+  <meta name="author" content="Nanda Rani">
+  <link rel="canonical" href="https://www.nandarani.in/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nanda Rani | AI and Cybersecurity Research">
+  <meta property="og:description" content="Nanda Rani — research at the intersection of artificial intelligence and cybersecurity.">
+  <meta property="og:url" content="https://www.nandarani.in/">
+  <meta property="og:image" content="https://www.nandarani.in/images/PROFILE2.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#153d40">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "name": "Nanda Rani | AI and Cybersecurity Research", "url": "https://www.nandarani.in/", "description": "Nanda Rani — research at the intersection of artificial intelligence and cybersecurity.", "mainEntity": {"@type": "Person", "name": "Nanda Rani", "url": "https://www.nandarani.in/", "image": "https://www.nandarani.in/images/PROFILE2.png", "jobTitle": "Postdoctoral Researcher · Helmholtz Global Fellow", "affiliation": {"@type": "Organization", "name": "CISPA Helmholtz Center for Information Security", "url": "https://cispa.de"}, "sameAs": ["https://www.linkedin.com/in/nandarani/", "https://scholar.google.com/citations?user=pI7T5RQAAAAJ", "https://github.com/nanda-rani"]}}</script>
+  <script src="assets/js/site.js" defer></script>
 </head>
-
-<script src="script.js"></script>
-
-
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="shell header-inner">
+    <a class="brand" href="index.html" aria-label="Nanda Rani — home"><span class="monogram" aria-hidden="true">NR<span>.</span></span></a>
+    <nav aria-label="Main navigation">
 
-<header>
-    <div class="container">
-        <h1>Nanda Rani</h1>
-        <p>Helmholtz Global Fellow | Prime Minister’s Research Fellow | Raman Charpak Fellow | PostDoc </p>
-        <p> CISPA Helmholtz Center for Information Security</p>
-        <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
-        <div id="overlay" onclick="closeMenu()"></div>
+        <!-- Home -->
+        <a href="index.html" aria-current="page">
+            <svg class="ui-icon" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor"
+                stroke-width="1.55"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true" focusable="false">
+                <path d="m3 10 9-7 9 7v11h-7v-7h-4v7H3z"/>
+            </svg>
+            <span>Home</span>
+        </a>
 
+        <!-- Research -->
+        <a href="research.html">
+            <svg class="ui-icon" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor"
+                stroke-width="1.55"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true" focusable="false">
+                <path d="M9 3h6m-5 0v7L4 19a1 1 0 0 0 1 2h14a1 1 0 0 0 1-2l-6-9V3M7 15h10"/>
+            </svg>
+            <span>Research</span>
+        </a>
 
-        <nav>
-            
-            <a href="#Biography">Biography</a>
-            <a href="#patents">Patents</a>
-            <a href="#publications">Publications</a>
-            <a href="#teaching">Teaching</a>
-            <a href="#presentation">Presentations</a>
-            <a href="#awards">Awards</a>
-            
-            <a href="#volunteer">Volunteer Experiences</a>
-            <a href="#peer-review">Peer Review</a>
-<!--             <a href="#mentors">Academic References</a> -->
-            <!-- <a href="#contact">Contact</a> -->
-            <!-- <a href="#collaborators">Collaborators</a> -->
+        <!-- Publications -->
+        <a href="publications.html">
+            <svg class="ui-icon" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor"
+                stroke-width="1.55"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true" focusable="false">
+                <rect x="5" y="3" width="14" height="18" rx="2"/>
+                <path d="M8 8h8m-8 4h8m-8 4h5"/>
+            </svg>
+            <span>Publications</span>
+        </a>
+
+        <!-- Teaching and supervision -->
+        <a href="teaching.html">
+            <svg class="ui-icon" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor"
+                stroke-width="1.55"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true" focusable="false">
+                <path d="m2 9 10-5 10 5-10 5L2 9Zm4 3v5c3 3 9 3 12 0v-5m4-3v7"/>
+            </svg>
+            <span>Teaching &amp; Supervision</span>
+        </a>
+
+        <!-- Academic activities -->
+        <a href="activities.html">
+            <svg class="ui-icon" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor"
+                stroke-width="1.55"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true" focusable="false">
+                <circle cx="9" cy="8" r="3"/>
+                <path d="M3 20v-2a6 6 0 0 1 12 0v2m1-15a3 3 0 0 1 0 6m2 3a5 5 0 0 1 3 4v2"/>
+            </svg>
+            <span>Activities</span>
+        </a>
+
+        <!-- Updates -->
+        <a href="news.html">
+            <svg class="ui-icon" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor"
+                stroke-width="1.55"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true" focusable="false">
+                <rect x="3" y="5" width="18" height="16" rx="2"/>
+                <path d="M7 3v4m10-4v4M3 10h18m-14 4h4m-4 3h8"/>
+            </svg>
+            <span>Updates</span>
+        </a>
+
+    </nav>
+    <!-- <nav aria-label="Main navigation"><a href="index.html" aria-current="page"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7v11h-7v-7h-4v7H3z"/></svg><span>Home</span></a><a href="research.html"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6m-5 0v7L4 19a1 1 0 0 0 1 2h14a1 1 0 0 0 1-2l-6-9V3M7 15h10"/></svg><span>Research</span></a><a href="publications.html"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8m-8 4h8m-8 4h5"/></svg><span>Publications</span></a><a href="teaching.html"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 3v5c3 3 9 3 12 0v-5m4-3v7"/></svg><span>Teaching</span></a><a href="activities.html"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2m1-15a3 3 0 0 1 0 6m2 3a5 5 0 0 1 3 4v2"/></svg><span>Activities</span></a><a href="news.html"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-14 4h4m-4 3h8"/></svg><span>Updates</span></a></nav> -->
+  </div></header>
+  <main id="main" class="shell home">
+    <div class="home-opening">
+        <section class="hero" id="Biography">
+            <aside class="profile-sidebar">
+                <div class="portrait-frame">
+                    <img class="portrait" src="images/PROFILE2.png" alt="Portrait of Nanda Rani" width="1024" height="1024" fetchpriority="high">
+                </div>
+                <nav class="profile-links" aria-label="Contact and academic profiles">
+                    <a class="social-link" href="mailto:nanda.rani@cispa.de" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span class="social-label">Email</span></a>
+                    <a class="social-link" href="https://www.linkedin.com/in/nandarani/" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 10v7m0-10v.1M11 17v-7m0 3a3 3 0 0 1 6 0v4"/></svg><span class="social-label">LinkedIn</span></a>
+                    <a class="social-link" href="https://scholar.google.com/citations?user=pI7T5RQAAAAJ" aria-label="Google Scholar" title="Google Scholar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 3v5c3 3 9 3 12 0v-5m4-3v7"/></svg><span class="social-label">Google Scholar</span></a>
+                    <a class="social-link" href="https://github.com/nanda-rani" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 19c-4.3 1.3-4.3-2.2-6-2.5m12 4v-3.3c0-1 .1-1.6-.5-2.3 3.3-.4 6.7-1.6 6.7-7.3A5.7 5.7 0 0 0 19.7 4a5.3 5.3 0 0 0-.2-4s-1.2-.4-4 1.5a15 15 0 0 0-7 0C5.7-.4 4.5 0 4.5 0a5.3 5.3 0 0 0-.2 4A5.7 5.7 0 0 0 2.8 7.6c0 5.7 3.4 6.9 6.7 7.3-.5.6-.7 1.3-.5 2.3v3.3" transform="translate(1 2) scale(.92)"/></svg><span class="social-label">GitHub</span></a>
+                </nav>
+            </aside>
+            <div class="intro">
+                <p class="eyebrow">Artificial intelligence &amp; cybersecurity</p>
+                <h1>Nanda Rani</h1>
+                <p class="position">Postdoctoral Researcher · Helmholtz Global Fellow</p>
+                <p class="affiliation"><a href="https://cispa.de">CISPA Helmholtz Center for Information Security</a></p>
+                <div class="bio">
+                    <p>
+                        My research lies at the intersection of
+                        <strong>artificial intelligence and cybersecurity</strong>.
+                        I develop methods to understand cyber threats, automate
+                        security analysis, and improve the security of AI and
+                        computing systems.
+                    </p>
+
+                    <p>
+                        At CISPA, I am hosted by
+                        <a href="https://christian-rossow.de/">Prof. Christian Rossow</a>.
+                        I received my Ph.D. in Computer Science and Engineering from
+                        <a href="https://www.iitk.ac.in/">IIT Kanpur</a>,
+                        where I was a <strong>Prime Minister’s Research Fellow</strong>
+                        under the supervision of
+                        <a href="https://sites.google.com/view/skshukla/home">Prof. Sandeep Kumar Shukla</a>.
+                        My doctoral research was also supported by the
+                        <strong>C3iHub Fellowship</strong> and the
+                        <strong>Raman–Charpak Fellowship</strong>.
+                    </p>
+                </div>
+                <details class="background">
+                    <summary>Academic and professional background</summary>
+                    <p>
+                      During my doctoral studies, I collaborated with
+                      <a href="https://www.s3.eurecom.fr/~balzarot/">Prof. Davide Balzarotti</a>
+                      at <a href="https://www.eurecom.fr/en">EURECOM</a>, France.
+                      I also collaborate with
+                      <a href="https://engineering.nyu.edu/faculty/ramesh-karri">Prof. Ramesh Karri</a>
+                      at <a href="https://www.nyu.edu/">New York University</a>, USA.
+                    </p>
+                    <!-- <p>During my Ph.D., I received the Raman–Charpak Fellowship to collaborate with <a href="https://www.s3.eurecom.fr/~balzarot/">Prof. Davide Balzarotti</a> at the <a href="https://www.eurecom.fr/en/research/networking-and-security-department">Digital Security Department</a> of <a href="https://www.eurecom.fr/en">EURECOM</a>, France. I also collaborate on research with <a href="https://engineering.nyu.edu/faculty/ramesh-karri">Prof. Ramesh Karri</a> at <a href="https://www.nyu.edu">New York University</a>, USA.</p> -->
+                    <p>Before my Ph.D., I completed my Master’s in Computer Science &amp; Engineering (Cybersecurity) at the <a href="https://diat.ac.in/">Defence Institute of Advanced Technology (DIAT)</a>, Pune, under the guidance of <a href="https://scholar.google.com/citations?user=S9vEXu0AAAAJ">Dr. Sunita Vikrant Dhavale</a>. I worked as a Senior Software Engineer at <a href="https://www.persistent.com/">Persistent Systems</a>, Pune, and as a research intern at the <a href="https://nciipc.gov.in/">National Critical Information Infrastructure Protection Centre (NCIIPC)</a>, New Delhi.</p>
+                </details>
+            </div>
+        </section>
+        <aside class="news-panel" id="recent-news">
+            <h2><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-14 4h4m-4 3h8"/></svg>Recent updates</h2>
+            <ul class="news-list">
+                <li id="news-2026-12-01">
+                    <time datetime="2026-12-01">01 Dec 2026</time>
+                    <div><strong>USENIX 2027.</strong> Program Committee Member (Artifact Evaluation).</div>
+                </li>
+                <li id="news-2026-11-19">
+                    <time datetime="2026-11-19">19 Nov 2026</time>
+                    <div><strong>CCS 2026.</strong> Received Top Artifact Evaluation Reviewer Award.</div>
+                </li>
+                <li id="news-2026-08-25">
+                    <time datetime="2026-08-25">25 Aug 2026</time>
+                    <div>US patent <a href="https://patentsgazette.uspto.gov/week34/OG/html/1549-4/US12719928-20260825.html">12,719,928 B2</a> granted for adaptive deception orchestration.</div>
+                </li>
+                <li id="news-2026-06-02">
+                    <time datetime="2026-06-02">06 Jun 2026</time>
+                    <div><strong>NDSS 2027.</strong> Program Committee Member (Artifact Evaluation).</div>
+                </li>
+                <!-- <li id="news-2026-05-19">
+                    <time datetime="2026-05-19">19 May 2026</time>
+                    <div><strong>CCS 2026.</strong> Program Committee Member (Artifact Evaluation).</div>
+                </li>
+                <li id="news-2026-03-10">
+                    <time datetime="2026-03-10">10 Mar 2026</time>
+                    <div><strong>ESORICS 2026.</strong> Paper on embedding collision attacks accepted.</div>
+                </li>
+                <li id="news-2026-01-01">
+                    <time datetime="2026-01-01">01 Jan 2026</time>
+                    <div>Joined CISPA as a <strong>Helmholtz Global Fellow</strong> and Postdoctoral Researcher.</div>
+                </li>
+                <li id="news-2025-11-22">
+                    <time datetime="2025-11-22">22 Nov 2025</time>
+                    <div>Defended my Ph.D. thesis at <strong>IIT Kanpur</strong>.</div>
+                </li> -->
+            </ul>
+            <p class="more"><a href="news.html">All updates</a> <span aria-hidden="true">→</span></p>
+        </aside>
+    </div>
+    <div class="highlights-grid">
+        <section class="distinction-panel" id="innovation">
+            <h2><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 3h9l5 5v13H5zM14 3v5h5M8 11h8m-8 3h8m-8 3h4"/></svg>Patents</h2>
+            <ul class="invention-register">
+                <li class="invention-entry">
+                    <span class="invention-symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 3h9l5 5v13H5zM14 3v5h5M8 11h8m-8 3h8m-8 3h4"/></svg></span>
+                    <div class="invention-body">
+                        <h3>Malware capability extraction</h3>
+                        <p>Patent no. 563203 · US application filed 18/812,003</p>
+                    </div>
+                    <span class="patent-status">India · GRANTED</span>
+                </li>
+                <li class="invention-entry">
+                    <span class="invention-symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 3h9l5 5v13H5zM14 3v5h5M8 11h8m-8 3h8m-8 3h4"/></svg></span>
+                    <div class="invention-body">
+                        <h3>Adaptive deception orchestration</h3>
+                        <p>India 568958 · US 12,719,928</p>
+                    </div>
+                    <span class="patent-status">India &amp; US · GRANTED</span>
+                </li>
+                <li class="invention-entry">
+                    <span class="invention-symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 3h9l5 5v13H5zM14 3v5h5M8 11h8m-8 3h8m-8 3h4"/></svg></span>
+                    <div class="invention-body">
+                        <h3>Cyber threat attribution</h3>
+                        <p>India 595712 · US application filed 19/210,186</p>
+                    </div>
+                    <span class="patent-status">India · GRANTED</span>
+                </li>
+            </ul>
+            <p class="more"><a href="publications.html#patents">Full patent records</a> <span aria-hidden="true">→</span></p>
+        </section>
+        <section class="distinction-panel" id="selected-honors">
+            <h2><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="5"/><path d="m8 12-2 9 6-3 6 3-2-9"/></svg>Honors &amp; fellowships</h2>
+            <ul class="fellowship-timeline">
+                <li class="fellowship-entry">
+                    <span class="fellowship-year" title="Jan 2026 – Dec 2027">2026</span>
+                    <div class="fellowship-body">
+                        <h3>Helmholtz Global Fellow</h3>
+                        <p>Helmholtz Association of German Research Centres</p>
+                    </div>
+                </li>
+                <li class="fellowship-entry">
+                    <span class="fellowship-year" title="Mar 2023 – Aug 2023">2023</span>
+                    <div class="fellowship-body">
+                        <h3>Raman Charpak Fellowship</h3>
+                        <p>Indo-French Centre for the Promotion of Advanced Research (IFCPAR/CEFIPRA)</p>
+                    </div>
+                </li>
+                <li class="fellowship-entry">
+                    <span class="fellowship-year" title="Aug 2022 – Jul 2025">2022</span>
+                    <div class="fellowship-body">
+                        <h3>Prime Minister’s Research Fellowship (PMRF)</h3>
+                        <p>Ministry of Education, Government of India</p>
+                    </div>
+                </li>
+            </ul>
+            <p class="more"><a href="activities.html#awards">All honors</a> <span aria-hidden="true">→</span></p>
+        </section>
+    </div>
+    <section class="section" id="research">
+        <h2><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6m-5 0v7L4 19a1 1 0 0 0 1 2h14a1 1 0 0 0 1-2l-6-9V3M7 15h10"/></svg>Research directions</h2>
+        <div class="theme-grid research-overview">
+            <article class="theme-preview theme-1">
+                <div class="theme-icon">
+                    <svg class="motif" viewBox="0 0 130 90" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 58 47 21 80 46 118 16 M47 21 58 72 80 46 118 73 M16 58 58 72 M80 46 118 16"/><g fill="currentColor" stroke="none"><circle cx="16" cy="58" r="4"/><circle cx="47" cy="21" r="5"/><circle cx="58" cy="72" r="4"/><circle cx="80" cy="46" r="6"/><circle cx="118" cy="16" r="4"/><circle cx="118" cy="73" r="4"/></g></svg>
+                </div>
+                <h3>
+                  <a href="research.html#ai-cybersecurity">
+                      Cyber Threat Intelligence
+                  </a>
+              </h3>
+
+              <p>
+                  I study threat attribution, adversary behavior and automated
+                  extraction and analysis of actionable threat intelligence.
+              </p>
+                <p class="more"><a href="research.html#ai-cybersecurity">Related work</a> <span aria-hidden="true">→</span></p>
+            </article>
+            <article class="theme-preview theme-2">
+                <div class="theme-icon">
+                    <svg class="motif" viewBox="0 0 130 90" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M65 11 109 34 109 59 65 83 21 59 21 34Z M65 11V83 M21 34 109 59 M109 34 21 59"/><circle cx="65" cy="47" r="16" fill="var(--card-bg,#f1f3eb)"/><circle cx="65" cy="47" r="6" fill="currentColor"/></svg>
+                </div>
+                <h3>
+                  <a href="research.html#ai-security">
+                      AI &amp; Security
+                  </a>
+              </h3>
+
+              <p>
+                  I investigate autonomous security agents, AI-driven security
+                  automation, agent evaluation and vulnerabilities in AI systems.
+              </p>
+                <p class="more"><a href="research.html#ai-security">Related work</a> <span aria-hidden="true">→</span></p>
+            </article>
+            <article class="theme-preview theme-3">
+                <div class="theme-icon">
+                    <svg class="motif" viewBox="0 0 130 90" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="22" y="16" width="84" height="59" rx="5"/><rect x="43" y="29" width="42" height="33" rx="2"/><path d="M8 28H22 M8 45H22 M8 62H22 M106 28H120 M106 45H120 M106 62H120 M54 5V16 M75 5V16 M54 75V87 M75 75V87 M43 45H55 L64 35 73 55 85 45"/></svg>
+                </div>
+                <h3>
+                  <a href="research.html#systems-security">
+                      Software &amp; Systems Security
+                  </a>
+              </h3>
+
+              <p>
+                  My research includes malware analysis,
+                  intrusion detection, cyber deception and industrial control
+                  system security.
+              </p>
+                <p class="more"><a href="research.html#systems-security">Related work</a> <span aria-hidden="true">→</span></p>
+            </article>
+        </div>
+    </section>
+    <section class="section" id="selected-publications">
+        <h2><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8m-8 4h8m-8 4h5"/></svg>Selected publications</h2>
+        <div class="selected-grid">
+            <article class="publication">
+                <div class="pub-heading">
+                    <h3><a href="publications.html#shao2025towards">Towards Effective Offensive Security LLM Agents: Hyperparameter Tuning, LLM as a Judge, and a Lightweight CTF Benchmark</a></h3>
+                    <!-- <span class="pub-status">Accepted</span> -->
+                </div>
+                <p class="authors">M Shao<sup>*</sup>, <strong>NANDA RANI</strong><sup>*</sup>, K Milner<sup>*</sup>, H Xi, M Udeshi, VSC Putrevu, B Dolan-Gavitt, SK Shukla, P Krishnamurthy, F Khorrami, R Karri, &amp; M Shafique</p>
+                <p class="pub-venue">
+                    40th AAAI Conference on Artificial Intelligence (AAAI-26) <span class="pub-year">· 2026</span>
+                    <a aria-label="ICORE 2026: AAAI, A*" class="pub-rank" href="https://portal.core.edu.au/conf-ranks/?by=all&amp;page=1&amp;search=AAAI&amp;sort=atitle&amp;source=all" title="ICORE 2026: AAAI, A*">CORE A*</a>
+                </p>
+                <p class="equal-note">* Equal contribution</p>
+                <div class="pub-actions">
+                    <a href="https://ojs.aaai.org/index.php/AAAI/article/view/40210" class="action-link"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8m-8 4h8m-8 4h5"/></svg>Paper</a>
+                    <a href="https://github.com/NYU-LLM-CTF/CTFTiny" class="action-link"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></svg>Code</a>
+                    <a href="publications.html#shao2025towards" class="action-link"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 7h7v7H6l-2 4m9-11h7v7h-4l-2 4"/></svg>BibTeX</a>
+                </div>
+            </article>
+            <article class="publication">
+
+                <div class="pub-heading">
+                    <h3>
+                        <a href="publications.html#embedding-collision-2026">
+                            Embedding Collision Attacks:
+                            A Representation-Level Threat to NLP Systems
+                        </a>
+                    </h3>
+                </div>
+
+                <p class="authors">
+                    B Saha, <strong>NANDA RANI</strong>,
+                    U Chatterjee, &amp; SK Shukla
+                </p>
+
+                <p class="pub-venue">
+                    European Symposium on Research in Computer Security
+                    (ESORICS 2026), pp. 131–152. Springer
+                    <span class="pub-year">· 2026</span>
+
+                    <a class="pub-rank"
+                    href="https://portal.core.edu.au/conf-ranks/?search=ESORICS"
+                    title="ICORE 2026: ESORICS, A"
+                    aria-label="ICORE 2026: ESORICS, A">
+                        CORE A
+                    </a>
+                </p>
+
+                <div class="pub-actions">
+
+                    <!-- Paper -->
+                    <a href="https://link.springer.com/chapter/10.1007/978-3-032-38702-8_7"
+                    class="action-link">
+                        <svg class="ui-icon" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor"
+                            stroke-width="1.55"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            aria-hidden="true" focusable="false">
+                            <rect x="5" y="3" width="14" height="18" rx="2"/>
+                            <path d="M8 8h8m-8 4h8m-8 4h5"/>
+                        </svg>
+                        Paper
+                    </a>
+
+                    <!-- Code -->
+                    <a href="https://github.com/bikasaha/ECA"
+                    class="action-link">
+                        <svg class="ui-icon" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor"
+                            stroke-width="1.55"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            aria-hidden="true" focusable="false">
+                            <path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/>
+                        </svg>
+                        Code
+                    </a>
+
+                    <!-- BibTeX -->
+                    <a href="publications.html#embedding-collision-2026"
+                    class="action-link">
+                        <svg class="ui-icon" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor"
+                            stroke-width="1.55"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            aria-hidden="true" focusable="false">
+                            <path d="M3 7h7v7H6l-2 4m9-11h7v7h-4l-2 4"/>
+                        </svg>
+                        BibTeX
+                    </a>
+
+                </div>
+
+            </article>
+            <article class="publication">
+                <div class="pub-heading">
+                    <h3><a href="publications.html#vitale2025polymorphism">The Polymorphism Maze: Understanding Diversities and Similarities in Malware Families</a></h3>
+                </div>
+                <p class="authors">A Vitale, S Aonzo, S Dambra, <strong>NANDA RANI</strong>, L Ippolito, P Kotzias, J Caballero, &amp; D Balzarotti</p>
+                <p class="pub-venue">
+                    In European Symposium on Research in Computer Security (pp. 505-525). Cham: Springer Nature Switzerland <span class="pub-year">· 2025</span>
+                    <a aria-label="ICORE 2026: ESORICS, A" class="pub-rank" href="https://portal.core.edu.au/conf-ranks/?by=all&amp;search=security" title="ICORE 2026: ESORICS, A">CORE A</a>
+                </p>
+                <div class="pub-actions">
+                    <a href="https://doi.org/10.1007/978-3-032-07894-0_26" class="action-link"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8m-8 4h8m-8 4h5"/></svg>Paper</a>
+                    <a href="publications.html#vitale2025polymorphism" class="action-link"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 7h7v7H6l-2 4m9-11h7v7h-4l-2 4"/></svg>BibTeX</a>
+                </div>
+            </article>
+            <article class="publication">
+                <div class="pub-heading">
+                    <h3><a href="publications.html#rani2025comprehensive">A Comprehensive Survey of Advanced Persistent Threat Attribution: Taxonomy, Methods, Challenges and Open Research Problems</a></h3>
+                </div>
+                <p class="authors"><strong>NANDA RANI</strong>, B Saha, &amp; SK Shukla</p>
+                <p class="pub-venue">
+                    Journal of Information Security and Applications <span class="pub-year">· 2025</span>
+                    <a aria-label="SCImago 2025: Q1 in Safety, Risk, Reliability and Quality (best quartile)" class="pub-rank" href="https://www.scimagojr.com/journalsearch.php?q=21100332403&amp;tip=sid" title="SCImago 2025: Q1 in Safety, Risk, Reliability and Quality (best quartile)">SJR Q1</a>
+                </p>
+                <div class="pub-actions">
+                    <a href="https://doi.org/10.1016/j.jisa.2025.104076" class="action-link"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8m-8 4h8m-8 4h5"/></svg>Paper</a>
+                    <a href="https://github.com/nanda-rani/A-Comprehensive-Survey-of-Automated-Advanced-Persistent-Threat-Attribution" class="action-link"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></svg>Data</a>
+                    <a href="publications.html#rani2025comprehensive" class="action-link"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 7h7v7H6l-2 4m9-11h7v7h-4l-2 4"/></svg>BibTeX</a>
+                </div>
+            </article>
+            <article class="publication">
+                <div class="pub-heading">
+                    <h3><a href="publications.html#saha2025malaware">MaLAware: Automating the Comprehension of Malicious Software Behaviours using Large Language Models (LLMs)</a></h3>
+                </div>
+                <p class="authors">B Saha, <strong>NANDA RANI</strong>, &amp; SK Shukla</p>
+                <p class="pub-venue">
+                    22nd International Conference on Mining Software Repositories (MSR 2025) <span class="pub-year">· 2025</span>
+                    <a aria-label="ICORE 2026: MSR, A" class="pub-rank" href="https://portal.core.edu.au/conf-ranks/?by=all&amp;page=1&amp;search=MSR&amp;sort=atitle&amp;source=all" title="ICORE 2026: MSR, A">CORE A</a>
+                </p>
+                <div class="pub-actions">
+                    <a href="https://ieeexplore.ieee.org/abstract/document/11025594" class="action-link"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8m-8 4h8m-8 4h5"/></svg>Paper</a>
+                    <a href="https://doi.org/10.5281/zenodo.14809826" class="action-link"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></svg>Code &amp; Dataset</a>
+                    <a href="publications.html#saha2025malaware" class="action-link"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 7h7v7H6l-2 4m9-11h7v7h-4l-2 4"/></svg>BibTeX</a>
+                </div>
+            </article>
+            <article class="publication">
+                <div class="pub-heading">
+                    <h3><a href="publications.html#rani2024ttpxhunter">TTPXHunter: Actionable Threat Intelligence Extraction as TTPs from Finished Cyber Threat Reports</a></h3>
+                </div>
+                <p class="authors"><strong>NANDA RANI</strong>, B Saha, V Maurya, &amp; SK Shukla</p>
+                <p class="pub-venue">
+                    Digital Threats: Research and Practice <span class="pub-year">· 2024</span>
+                    <a aria-label="SCImago 2025: Q1 in Safety Research (best quartile); Q2 in Computer Networks and Communications and Computer Science Applications. 2024 best quartile: Q2." class="pub-rank" href="https://www.scimagojr.com/journalsearch.php?q=21101080424&amp;tip=sid" title="SCImago 2025: Q1 in Safety Research (best quartile); Q2 in Computer Networks and Communications and Computer Science Applications. 2024 best quartile: Q2.">SJR Q1</a>
+                </p>
+                <div class="pub-actions">
+                    <a href="https://dl.acm.org/doi/10.1145/3696427" class="action-link"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8m-8 4h8m-8 4h5"/></svg>Paper</a>
+                    <a href="https://github.com/nanda-rani/TTPXHunter-Actionable-Threat-Intelligence-Extraction-as-TTPs-from-Finished-Cyber-Threat-Reports" class="action-link"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></svg>Code &amp; Dataset</a>
+                    <a href="publications.html#rani2024ttpxhunter" class="action-link"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 7h7v7H6l-2 4m9-11h7v7h-4l-2 4"/></svg>BibTeX</a>
+                </div>
+            </article>
+        </div>
+        <p class="more"><a href="publications.html">All publications</a> <span aria-hidden="true">→</span></p>
+    </section>
+    <section class="section" id="contact">
+        <h2><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Contact</h2>
+        <div class="contact-block">
+            <address>Otto-Hahn-Str. 14, Room 1.08<br>44227 Dortmund, Germany</address>
+            <div class="contact-links">
+                <a href="mailto:nanda.rani@cispa.de">nanda.rani@cispa.de</a>
+                <a href="https://www.linkedin.com/in/nandarani/">LinkedIn</a>
+                <!-- <a href="https://scholar.google.com/citations?user=pI7T5RQAAAAJ">Google Scholar</a>
+                <a href="https://github.com/nanda-rani">GitHub</a> -->
+            </div>
+        </div>
+        <nav class="archive-links" aria-label="Academic record links">
+            <span id="patents"><a href="publications.html#patents">Patents</a></span>
+            <span id="publications"><a href="publications.html">Publications</a></span>
+            <span id="teaching"><a href="teaching.html">Teaching &amp; Supervision</a></span>
+            <span id="presentation"><a href="activities.html#talks">Presentations</a></span>
+            <span id="talks"><a href="activities.html#talks">Talks</a></span>
+            <span id="awards"><a href="activities.html#awards">Awards</a></span>
+            <span id="volunteer"><a href="activities.html#volunteer">Academic activities</a></span>
+            <span id="peer-review"><a href="activities.html#peer-review">Peer review</a></span>
+            <span id="review"><a href="activities.html#peer-review">Reviewing</a></span>
         </nav>
-    </div>
-</header>
-
-
-
-<div class="main-content container">
-    <div class="left-column">
-    <img src="images/PROFILE2.png" alt="Profile Photo" class="profile-img">
-    
-    <p class="short-bio">
-        I am a Postdoctoral Researcher at
-        <a href="https://cispa.de" target="_blank">CISPA Helmholtz Center for Information Security</a>.
-    </p>
-
-    <h3 class="section-heading">Research Interests</h3>
-    <ul class="interest-list" style="text-align: left;">
-        <li>LLM and Cybersecurity</li>
-        <li>Cyber Threat Intelligence and Attribution</li>
-        <li>Advanced Persistent Threats (APT) Analysis</li>
-        <!-- <li>Cyber Threat Attribution</li> -->
-        <!-- <li>Agentic AI for cybersecurity</li> -->
-        <li>Intrusion Detection System</li>
-        <li>Industrial Control System Security</li>
-        <li>Malware Analysis</li>
-        <!-- <li>Machine Learning for Malware Detection</li> -->
-    </ul>
-
-    <!-- <h3 class="section-heading">Skills</h3>
-<ul class="skills-list">
-    <li><strong>Programming Languages:</strong> C, C++, Python</li>
-    <li><strong>Web Technologies:</strong> HTML, CSS, JavaScript, Flask, Streamlit</li>
-    <li><strong>Database Systems:</strong> MySQL, Milvus, Neo4j</li>
-    <li><strong>Data Science & Machine Learning:</strong> scikit-learn, TensorFlow, PyTorch, pandas, NumPy, matplotlib</li>
-    <li><strong>DevOps & Version Control:</strong> Git, GitHub, Docker, GitLab</li>
-    <li><strong>Other Tools & Technologies:</strong> Wireshark, Snort, Ghidra, YARA, Radare2</li>
-</ul> -->
-
-
-
-    <h3 class="section-heading">Contact</h3>
-
-        <p><strong>Address:</strong><br>
-      Joseph-von-Fraunhofer-Straße 20,<br>
-      room 1.25, 44227 Dortmund<br>
-      Germany</p>
-
-        <div class="email-section">
-        <a href="mailto:nanda.rani@cispa.de" title="Email">
-            <img src="images/email.png" alt="Email" class="email-icon"> nanda.rani@cispa.de
-        </a>
-        <br>
-        <!-- <a href="mailto:nandarani1109@gmail.com" title="Email">
-            <img src="images/email.png" alt="Email" class="email-icon"> nandarani1109@gmail.com
-        </a> -->
-        <!-- <a href="mailto:nandarani1109@gmail.com">nandarani1109@gmail.com</a> -->
-    </div>
-
-    <div class="social-icons">
-        <a href="https://www.linkedin.com/in/nandarani/" target="_blank" title="LinkedIn">
-            <img src="images/linkedin.png" alt="LinkedIn">
-        </a>
-        <a href="https://scholar.google.com/citations?user=pI7T5RQAAAAJ" target="_blank" title="Google Scholar">
-            <img src="images/scholar.png" alt="Google Scholar">
-        </a>
-        <a href="https://github.com/nanda-rani" target="_blank" title="GitHub">
-            <img src="images/github.png" alt="GitHub">
-        </a>
-    </div>
-
-
-</div>
-
-
-    <div class="right-column">
-        
-        <!-- <section id="Biography">
-            <h2>Biography</h2>
-            <p>
-                Nanda Rani is a Prime Minister’s Research Fellow(PMRF) Ph.D. candidate at the <a href="https://www.iitk.ac.in" target="_blank">Indian Institute of Technology Kanpur</a> and working with <a href="https://sites.google.com/view/skshukla/home" target="_blank">Prof. Sandeep Kumar Shukla</a>. Her research focuses on <strong>Advanced Persistent Threat (APT) Attribution</strong>. She also worked with <a href="https://www.s3.eurecom.fr/~balzarot/" target="_blank">Prof. Davide Balzarotti</a> during her visit to the <a href="https://www.eurecom.fr/en/research/networking-and-security-department" target="_blank">Digital Security Department</a> at <a href="https://www.eurecom.fr/en" target="_blank">Eurecom Institute</a> in Sophia Antipolis, France, as part of her PhD research.
-            </p>
-            <p>
-                Before joining IIT Kanpur, she completed her Master’s in Computer Science & Engineering (Cybersecurity) from <a href="https://diat.ac.in/" target="_blank">Defence Institute of Advanced Technology</a>, under the supervision of <a href="https://diat.ac.in/faculty/dr-sunita-vikrant-dhavale/" target="_blank">Dr. Sunita Vikrant Dhavale</a>. Additionally, she gained industry experience as a Senior Software Engineer at <a href="https://www.persistent.com/" target="_blank">Persistent Systems (Pune)</a> and worked as a research intern at the <a href="https://nciipc.gov.in/" target="_blank">National Critical Information Infrastructure Protection Centre (NCIIPC, New Delhi)</a>.
-            </p>
-
-            <p>Current Status: Thesis Submitted</p>
-        </section> -->
-
-        <section id="Biography">
-    <h2>Biography</h2>
-    <p>
-        Nanda Rani is a Helmholtz Global Fellow and a Postdoctoral Researcher at CISPA – Helmholtz Center for Information Security, hosted by 
-        <a href="https://christian-rossow.de" target="_blank">Prof. Christian Rossow</a>. 
-        She was also awarded the Prime Minister’s Research Fellowship (PMRF) for her Ph.D. at the Department of Computer Science and Engineering at the 
-        <a href="https://www.iitk.ac.in" target="_blank">Indian Institute of Technology Kanpur, India</a>, 
-        where she worked with 
-        <a href="https://sites.google.com/view/skshukla/home" target="_blank">Prof. Sandeep Kumar Shukla</a>. 
-        Her research primarily focuses on the intersection of AI and cybersecurity, including Advanced Persistent Threat (APT) attribution, 
-        Cyber Threat Intelligence, 
-        Intrusion Detection Systems, 
-        Industrial Control System Security, 
-        and Malware Analysis. 
-        During her doctoral work, she was also awarded the Raman-Charpak Fellowship to collaborate with 
-        <a href="https://www.s3.eurecom.fr/~balzarot/" target="_blank">Prof. Davide Balzarotti</a> 
-        during a research visit to the 
-        <a href="https://www.eurecom.fr/en/research/networking-and-security-department" target="_blank">Digital Security Department</a> 
-        at the 
-        <a href="https://www.eurecom.fr/en" target="_blank">Eurecom Institute</a>, France. 
-         
-        She also actively collaborates on research with 
-        <a href="https://engineering.nyu.edu/faculty/ramesh-karri" target="_blank">Prof. Ramesh Karri</a>.
-        </p>
-
-    
-    <p>
-        Prior to her Ph.D., she completed her Master’s in Computer Science & Engineering (Cybersecurity) from the 
-        <a href="https://diat.ac.in/" target="_blank">Defence Institute of Advanced Technology (DIAT)</a>, Pune, 
-        under the guidance of 
-        <a href="https://scholar.google.com/citations?user=S9vEXu0AAAAJ" target="_blank">Dr. Sunita Vikrant Dhavale</a>. 
-        She also gained industry experience as a Senior Software Engineer at 
-        <a href="https://www.persistent.com/" target="_blank">Persistent Systems, Pune</a>, 
-        and worked as a research intern at the 
-        <a href="https://nciipc.gov.in/" target="_blank">National Critical Information Infrastructure Protection Centre (NCIIPC)</a>, New Delhi.
-    </p>
-
-    <!-- <p><strong>Current Status:</strong> Thesis Submitted</p> -->
-    <!-- <p class="current-status">Current Status: </p> PhD Thesis Submitted, Expected Completion: Sept/Oct 2025 -->
-     <!-- <p class="current-status">
-    Current Status: <span class="status-text">PhD Thesis Submitted, Expected Completion: Oct 2025</span>
-</p>
-
-    <p class="current-status">
-    <span class="status-text">Open to Postdoctoral Research Opportunities in Cybersecurity and AI</span>
-</p> -->
-
-</section>
-
-<!--         
-        <section id="recent-news">
-            <h2>Recent Announcements</h2>
-            <div class="news-bar-vertical">
-                <div class="news-content-vertical">
-                    <ul class="scrolling-vertical">
-                        <li><span class="news-icon">📢</span> <b>[13 Jan 2025]</b> Recent paper titled "MaLAware: Automating the Comprehension of Malicious Software Behaviours using Large Language Models (LLMs)" is accepted at the 22nd International Conference on Mining Software Repositories (MSR 2025) (Core A). </li>
-                        
-                        <li><span class="news-icon">📢</span> <b>[21 Dec 2024]</b> The paper titled "Automated Classification of Cybercrime Complaints using Transformer-based Language Models for Hinglish Texts" is up on Arxiv. </li>
-                        
-                        <li><span class="news-icon">📢</span> <b>[20 Oct 2024]</b> Recent paper titled "MAD: A Meta-Learning Approach to Detect Advanced Persistent Threats using Provenance Data in Industrial IoT" is accepted at Workshop on AI for Cyber Threat Intelligence (WAITI) 2024 co-located with the Annual Computer Security Applications Conference (ACSAC24). </li>
-                        
-                        <li><span class="news-icon">📢</span> <b>[26 Sept 2024]</b> Recent paper titled "Chasing the Shadows: TTPs in Action to Attribute Advanced Persistent Threats" is up on Arxiv. </li>
-                        
-                        <li><span class="news-icon">📢</span> <b>[19 Sept 2024]</b> Recent survey titled "A Comprehensive Survey of Advanced Persistent Threat Attribution: Taxonomy, Methods, Challenges and Open Research Problems" is up on Arxiv. </li> -->
-                        
-                        
-                        <!-- <li><span class="news-icon">🏆</span>  Poster  at DEF Event</li>
-                        <li><span class="news-icon">🎤</span> Invited talk at ABC Workshop</li>
-                        <li><span class="news-icon">🚀</span> Project Launch next month</li> -->
-                    <!-- </ul>
-                </div>
-            </div>
-        </section> -->
-
-
-<section id="recent-news">
-    <h2>Recent Announcements</h2>
-    <div class="news-bar-vertical">
-        <div class="news-content-vertical">
-            <ul class="scrolling-vertical">
-
-                <li class="news-item">
-                    <span class="news-icon">📢</span>
-                    <span class="news-date">[10 Mar 2026]</span>
-                    <span class="news-text">
-                        Recent paper titled <em>Embedding Collision Attacks: A Representation-Level Threat to NLP Systems</em> is accepted at ESORICS 2026.
-                    </span>
-                </li>
-
-                <li class="news-item">
-                    <span class="news-icon">🚀</span>
-                    <span class="news-date">[01 Jan 2026]</span>
-                    <span class="news-text">
-                        Joined CISPA – Helmholtz Center for Information Security as a <em>Helmholtz Global Fellow and Postdoctoral Researcher</em>
-                    </span>
-                </li>
-
-
-                <li class="news-item">
-                    <span class="news-icon">🎓</span>
-                    <span class="news-date">[22 Nov 2025]</span>
-                    <span class="news-text">
-                        Successfully defended my <em>Ph.D. thesis</em> at the Department of Computer Science and Engineering, IIT Kanpur
-                    </span>
-                </li>
-
-                <li class="news-item">
-                    <span class="news-icon">📢</span>
-                    <span class="news-date">[08 Nov 2025]</span>
-                    <span class="news-text">Recent paper titled <em>"Towards Effective Offensive Security LLM Agents: Hyperparameter Tuning, LLM as a Judge, and a Lightweight CTF Benchmark"</em> is accepted at the AAAI Conference on Artificial Intelligence (AAAI-26)</span>
-                </li>
-
-                <!-- <li class="news-item">
-                    <span class="news-icon">📢</span>
-                    <span class="news-date">[28 Jul 2025]</span>
-                    <span class="news-text">Recent paper titled <em>"Decoding Shadows: Towards Tactics, Techniques, and Procedures (TTP)-based Advanced Persistent Threat (APT) Attribution"</em> is accepted at the Information Security Journal: A Global Perspective</span>
-                </li> -->
-
-                <li class="news-item">
-                    <span class="news-icon">📢</span>
-                    <span class="news-date">[23 Jul 2025]</span>
-                    <span class="news-text">Indian patent titled <em>"SYSTEM AND METHOD FOR ADAPTIVE DECEPTION ORCHESTRATION"</em> has been granted having <b>Patent No.: 568958</b></span>
-                </li>
-                
-                <li class="news-item">
-                    <span class="news-icon">📢</span>
-                    <span class="news-date">[23 Jun 2025]</span>
-                    <span class="news-text">Recent paper titled <em>"The Polymorphism Maze: Understanding Diversities and Similarities in Malware Families"</em> is accepted at the 30<sup>th</sup> European Symposium on Research in Computer Security (ESORICS) 2025</span>
-                </li>
-
-                <!-- <li class="news-item">
-                    <span class="news-icon">📢</span>
-                    <span class="news-date">[12 May 2025]</span>
-                    <span class="news-text">Successfully passed <em>PhD Open Seminar (Pre-submission seminar)</em> at CSE Dept IIT Kanpur</span>
-                </li> -->
-
-                <li class="news-item">
-                    <span class="news-icon">📢</span>
-                    <span class="news-date">[21 Mar 2025]</span>
-                    <span class="news-text">Indian patent titled <em>"SYSTEM FOR EXTRACTING MALWARE CAPABILITIES AND METHOD THEREOF"</em> has been granted having <b>Patent No.: 563203</b></span>
-                </li>
-                
-                <li class="news-item">
-                    <span class="news-icon">📢</span>
-                    <span class="news-date">[13 Jan 2025]</span>
-                    <span class="news-text">Recent paper titled <em>"MaLAware: Automating the Comprehension of Malicious Software Behaviours using Large Language Models (LLMs)"</em> is accepted at the 22nd International Conference on Mining Software Repositories (MSR 2025)</span>
-                </li>
-
-                <!-- <li class="news-item">
-                    <span class="news-icon">📢</span>
-                    <span class="news-date">[20 Oct 2024]</span>
-                    <span class="news-text">Recent paper titled <em>"MAD: A Meta-Learning Approach to Detect Advanced Persistent Threats using Provenance Data in Industrial IoT"</em> is accepted at WAITI 2024 co-located with ACSAC24</span>
-                </li> -->
-
-                <!-- <li class="news-item">
-                    <span class="news-icon">📢</span>
-                    <span class="news-date">[26 Sept 2024]</span>
-                    <span class="news-text">Recent paper titled <em>"Chasing the Shadows: TTPs in Action to Attribute Advanced Persistent Threats"</em> is up on Arxiv.</span>
-                </li>
-
-                <li class="news-item">
-                    <span class="news-icon">📢</span>
-                    <span class="news-date">[11 Jun 2025]</span>
-                    <span class="news-text">Recent paper titled <em>"AURA: A Multi-Agent Intelligence Framework for Knowledge-Enhanced Cyber Threat Attribution"</em> is up on Arxiv.</span>
-                </li> -->
-
-            </ul>
-        </div>
-    </div>
-</section>
-
-        <!-- <ul class="publication-list">
-            <li>
-                <span class="pub-icon">📄</span>
-                NANDA RANI, B Saha, & SK Shukla (2025). 
-                <a href="https://link-to-your-paper.com" target="_blank" class="pub-title">
-                    A Comprehensive Survey of Advanced Persistent Threat Attribution: Taxonomy, Methods, Challenges and Open Research Problems
-                </a>. 
-                <em>Journal of Information Security and Applications</em>.
-
-                <button class="cite-button" onclick="showCitation('cite1')">Cite</button>
-
-                <div class="citation-popup" id="cite1">
-                    <pre>@article{rani2025apt,
-        title={A Comprehensive Survey of Advanced Persistent Threat Attribution: Taxonomy, Methods, Challenges and Open Research Problems},
-        author={Rani, Nanda and Saha, Bikash and Shukla, Sandeep Kumar},
-        journal={Journal of Information Security and Applications},
-        year={2025}
-        }</pre>
-                    <button onclick="copyCitation('cite1')">Copy</button>
-                    <button onclick="hideCitation('cite1')">Close</button>
-                </div>
-            </li>
-        </ul> -->
-
-
-        <section id="patents">
-            <h2 id="patents">Patents</h2>
-            <ul class="patent-list">
-
-            <li>
-                <span class="pub-icon">🔒</span>
-                <strong>System for Extracting Malware Capabilities and Method Thereof</strong><br>
-                Inventors: <em>B Saha, NANDA RANI, & SK Shukla</em><br>
-                <strong>India:</strong> Patent No. 563203 <strong>(GRANTED)</strong> &nbsp; | &nbsp;
-                <strong>US:</strong> Patent Application No. 18/812,003 (Filed)
-            </li>
-
-            <li>
-                <span class="pub-icon">🔒</span>
-                <strong>System and Method for Adaptive Masking-based Deception Orchestration</strong><br>
-                Inventors: <em>VSC Putrevu, S Mukhopadhyay, S Manna, NANDA RANI, A Vaid, H Chunduri, PM Anand, & SK Shukla</em><br>
-                <strong>India:</strong> Patent No. 568958 <strong>(GRANTED)</strong> &nbsp; | &nbsp;
-                <strong>US:</strong> Patent Application No.: 63/627,859 (Filed)
-            </li>
-
-
-            <li>
-                <span class="pub-icon">🔒</span>
-                <strong>System for Attributing Cyber Threats and Method Thereof</strong><br>
-                Inventors: <em>NANDA RANI, B Saha, V Maurya, & SK Shukla</em><br>
-                <strong>India:</strong> Patent Application No. 202411061807 (Filed) &nbsp; | &nbsp;
-                <strong>US:</strong> Patent Application No.: 19/210,186 (Filed)
-            </li>
-
-            </ul>
-
-
-        </section>
-
-
-
-
-<section id="publications">
-<h2>Publications</h2>
-
-
-
- <!-- Journal papers -->
- <h3 style="margin-top: 20px; border-bottom: 1px solid #ddd; padding-bottom: 5px;">📰 Journals / Transactions</h3>
-
-<ul class="publication-list">
-
-
-<!-- Paper start -->
-<li>
-    <span class="pub-icon">📝</span>
-    <strong>NANDA RANI</strong>, & SK Shukla (2025).
-        <em>AURA: A Multi-Agent Intelligence Framework for Knowledge-Enhanced Cyber Threat Attribution</em>. 
-    Under review for the Special Issue "<em>Generative AI in Cybersecurity</em>", 
-    <em>Future Generation Computer Systems (FGCS) journal</em>.
-    <!-- Paper Link Button -->
-    <button class="link-button" onclick="window.open('https://arxiv.org/abs/2506.10175', '_blank')">Paper</button>
-
-    <!-- Cite Button -->
-    <button class="cite-button" onclick="showCitation('J7')">Cite</button>
-
-    <!-- Citation Popup -->
-    <div class="citation-popup" id="J7">
-<pre>@article{rani2025aura,
-  title={AURA: A Multi-Agent Intelligence Framework for Knowledge-Enhanced Cyber Threat Attribution},
-  author={Rani, Nanda and Shukla, Sandeep Kumar},
-  journal={arXiv preprint arXiv:2506.10175},
-  year={2025}
-}</pre>
-    <button onclick="copyCitation('J7')">Copy</button>
-    <button onclick="hideCitation('J7')">Close</button>
-    </div>
-</li>
-
-<!-- Paper End -->
-
-
-<!-- Paper start -->
-<li>
-    <span class="pub-icon">📝</span>
-    M Udeshi, M Shao, H Xi, <strong>NANDA RANI</strong>, K Milner, VSC Putrevu, B Dolan-Gavitt, SK Shukla, P Krishnamurthy, F Khorrami, R Karri, & M Shafique (2025).
-    <em>D-CIPHER: Dynamic Collaborative Intelligent Agents with Planning and Heterogeneous Execution for Enhanced Reasoning in Offensive Security.</em>
-    Under review at <em> IEEE Transactions on Information Forensics and Security</em>.
-
-    <!-- Paper Link Button -->
-    <button class="link-button" onclick="window.open('https://arxiv.org/abs/2502.10931', '_blank')">Paper</button>
-
-    <!-- GitHub Link Button -->
-    <button class="link-button" onclick="window.open('https://github.com/NYU-LLM-CTF/nyuctf_agents', '_blank')">Code</button>
-
-    <!-- Cite Button -->
-    <button class="cite-button" onclick="showCitation('J6')">Cite</button>
-
-    <!-- Citation Popup -->
-    <div class="citation-popup" id="J6">
-<pre>@article{udeshi2025d,
-  title={D-CIPHER: Dynamic Collaborative Intelligent Agents with Planning and Heterogeneous Execution for Enhanced Reasoning in Offensive Security},
-  author={Udeshi, Meet and Shao, Minghao and Xi, Haoran and Rani, Nanda and Milner, Kimberly and Sai Charan Putrevu, Venkata and B Dolan-Gavittrendan and Shukla, Sandeep Kumar and Krishnamurthy, Prashanth and Khorrami, Farshad and others},
-  journal={arXiv e-prints},
-  pages={arXiv--2502},
-  year={2025}
-}</pre>
-    <button onclick="copyCitation('J6')">Copy</button>
-    <button onclick="hideCitation('J6')">Close</button>
-    </div>
-</li>
-
-<!-- Paper End -->
-
-
-<!-- Paper start -->
-<li>
-    <span class="pub-icon">📝</span>
-    <strong>NANDA RANI</strong>, B Saha, & SK Shukla (2025).
-        <em>A Comprehensive Survey of Advanced Persistent Threat Attribution: Taxonomy, Methods, Challenges and Open Research Problems. </em>
-    <em>Journal of Information Security and Applications</em>.
-
-    <!-- Paper Link Button -->
-    <button class="link-button" onclick="window.open('https://doi.org/10.1016/j.jisa.2025.104076', '_blank')">Paper</button>
-
-    <!-- GitHub Link Button -->
-    <button class="link-button" onclick="window.open('https://github.com/nanda-rani/A-Comprehensive-Survey-of-Automated-Advanced-Persistent-Threat-Attribution', '_blank')">Data</button>
-
-    <!-- Cite Button -->
-    <button class="cite-button" onclick="showCitation('J5')">Cite</button>
-
-    <!-- Citation Popup -->
-    <div class="citation-popup" id="J5">
-<pre>@article{rani2025comprehensive,
-  title={A comprehensive survey of automated Advanced Persistent Threat attribution: Taxonomy, methods, challenges and open research problems},
-  author={Rani, Nanda and Saha, Bikash and Shukla, Sandeep Kumar},
-  journal={Journal of Information Security and Applications},
-  volume={92},
-  pages={104076},
-  year={2025},
-  publisher={Elsevier}
-}</pre>
-    <button onclick="copyCitation('J5')">Copy</button>
-    <button onclick="hideCitation('J5')">Close</button>
-    </div>
-</li>
-
-<!-- Paper End -->
-
-
-<!-- Paper start -->
-<li>
-    <span class="pub-icon">📝</span>
-    <strong>NANDA RANI</strong>, B Saha, V Maurya, & SK Shukla (2025).
-    <em>Decoding Shadows: Towards Tactics, Techniques, and Procedures (TTP)-based Advanced Persistent Threat (APT) Attribution.</em>
-    <em> Information Security Journal: A Global Perspective, 1-28.</em>.
-
-    <!-- Paper Link Button -->
-    <button class="link-button" onclick="window.open('https://doi.org/10.1080/19393555.2025.2543450', '_blank')">Paper</button>
-
-    <!-- GitHub Link Button -->
-    <button class="link-button" onclick="window.open('https://github.com/nanda-rani/ATTRACT', '_blank')">Code</button>
-
-    <!-- Cite Button -->
-    <button class="cite-button" onclick="showCitation('J4')">Cite</button>
-
-    <!-- Citation Popup -->
-    <div class="citation-popup" id="J4">
-<pre>@article{rani2025decoding,
-  title={Decoding shadows: Towards Tactics, Techniques, and Procedures (TTP)-based Advanced Persistent Threat (APT) attribution},
-  author={Rani, Nanda and Saha, Bikash and Maurya, Vikas and Shukla, Sandeep Kumar},
-  journal={Information Security Journal: A Global Perspective},
-  pages={1--28},
-  year={2025},
-  publisher={Taylor \& Francis}
-}
-</pre>
-    <button onclick="copyCitation('J4')">Copy</button>
-    <button onclick="hideCitation('J4')">Close</button>
-    </div>
-</li>
-
-<!-- Paper End -->
-
-
-
-
-<!-- Paper start -->
-<li>
-    <span class="pub-icon">📝</span>
-    <strong>NANDA RANI</strong>, D Singh, B Saha, & SK Shukla (2024).
-    <em>Automated Classification of Cybercrime Complaints using Transformer-based Language Models for Hinglish Texts</em>.
-    <em>arXiv preprint arXiv:2412.16614</em>.
-    <button class="link-button" onclick="window.open('https://arxiv.org/abs/2412.16614', '_blank')">Paper</button>
-    <button class="cite-button" onclick="showCitation('J3')">Cite</button>
-    <div class="citation-popup" id="J3">
-<pre>@article{rani2024automated,
-  title={Automated Classification of Cybercrime Complaints using Transformer-based Language Models for Hinglish Texts},
-  author={Rani, Nanda and Singh, Divyanshu and Saha, Bikash and Shukla, Sandeep Kumar},
-  journal={arXiv preprint arXiv:2412.16614},
-  year={2024}
-}</pre>
-    <button onclick="copyCitation('J3')">Copy</button>
-    <button onclick="hideCitation('J3')">Close</button>
-    </div>
-</li>
-
-<!-- Paper End -->
-
-
-<!-- Paper start -->
-<li>
-    <span class="pub-icon">📝</span>
-    <strong>NANDA RANI</strong>, B Saha, V Maurya, & SK Shukla (2024).
-    <em>TTPXHunter: Actionable Threat Intelligence Extraction as TTPs from Finished Cyber Threat Reports</em>.
-    <em>Digital Threats: Research and Practice </em>.
-    <button class="link-button" onclick="window.open('https://dl.acm.org/doi/10.1145/3696427', '_blank')">Paper</button>
-    <button class="link-button" onclick="window.open('https://github.com/nanda-rani/TTPXHunter-Actionable-Threat-Intelligence-Extraction-as-TTPs-from-Finished-Cyber-Threat-Reports', '_blank')">Code & Dataset</button>
-    <button class="cite-button" onclick="showCitation('J2')">Cite</button>
-    <div class="citation-popup" id="J2">
-<pre>@article{rani2024ttpxhunter,
-  title={TTPXHunter: Actionable threat intelligence extraction as TTPs from finished cyber threat reports},
-  author={Rani, Nanda and Saha, Bikash and Maurya, Vikas and Shukla, Sandeep Kumar},
-  journal={Digital Threats: Research and Practice},
-  volume={5},
-  number={4},
-  pages={1--19},
-  year={2024},
-  publisher={ACM New York, NY}
-}</pre>
-    <button onclick="copyCitation('J2')">Copy</button>
-    <button onclick="hideCitation('J2')">Close</button>
-    </div>
-</li>
-
-<!-- Paper End -->
-
-
-<!-- Paper start -->
-<li>
-    <span class="pub-icon">📝</span>
-    VSC Putrevu, S Mukhopadhyay, S Manna, <strong>NANDA RANI</strong>, A Vaid, H Chunduri, PM Anand, & SK Shukla (2024).
-    <em>ADAPT: Adaptive Camouflage Based Deception Orchestration For Trapping Advanced Persistent Threats</em>.
-    <em>Digital Threats: Research and Practice </em>.
-    <button class="link-button" onclick="window.open('https://dl.acm.org/doi/full/10.1145/3651991', '_blank')">Paper</button>
-    <button class="cite-button" onclick="showCitation('J1')">Cite</button>
-    <div class="citation-popup" id="J1">
-<pre>@article{putrevu2024adapt,
-  title={Adapt: Adaptive camouflage based deception orchestration for trapping advanced persistent threats},
-  author={Putrevu, Venkata Sai Charan and Mukhopadhyay, Subhasis and Manna, Subhajit and Rani, Nanda and Vaid, Ansh and Chunduri, Hrushikesh and Putrevu, Mohan Anand and Shukla, Sandeep},
-  journal={Digital Threats: Research and Practice},
-  volume={5},
-  number={3},
-  pages={1--35},
-  year={2024},
-  publisher={ACM New York, NY}
-}</pre>
-    <button onclick="copyCitation('J1')">Copy</button>
-    <button onclick="hideCitation('J1')">Close</button>
-    </div>
-</li>
-
-<!-- Paper End -->
-
-</ul>
-
-
-
-
-
-
-<h3 style="margin-top: 20px; border-bottom: 1px solid #ddd; padding-bottom: 5px;">🎤 Conferences</h3>
-
-<ul class="publication-list">
-
-
-<!-- Paper start -->
-<li>
-    <span class="pub-icon">📝</span> 
-    M Shao<sup style="font-size: 15px; color: rgb(178, 58, 58); margin: 5px 0 0 0;">*</sup>, <strong>NANDA RANI</strong><sup style="font-size: 15px; color: rgb(178, 58, 58); margin: 5px 0 0 0;">*</sup>, K Milner<sup style="font-size: 15px; color: rgb(178, 58, 58); margin: 5px 0 0 0;">*</sup>, H Xi, M Udeshi, VSC Putrevu, B Dolan-Gavitt, SK Shukla, P Krishnamurthy, F Khorrami, R Karri, & M Shafique (2025).
-        <em>Towards Effective Offensive Security LLM Agents: Hyperparameter Tuning, LLM as a Judge, and a Lightweight CTF Benchmark</em>. 
-    Accepted at <em>the 40<sup>th</sup> AAAI Conference on Artificial Intelligence (AAAI-26)</em>.
-    <!-- Paper Link Button -->
-    <button class="link-button" onclick="window.open('https://arxiv.org/abs/2508.05674', '_blank')">Paper</button>
-
-    <!-- GitHub Link Button -->
-    <button class="link-button" onclick="window.open('https://github.com/NYU-LLM-CTF/CTFTiny', '_blank')">Code</button>
-
-    <!-- Cite Button -->
-    <button class="cite-button" onclick="showCitation('citey')">Cite</button>
-
-    <!-- Citation Popup -->
-    <div class="citation-popup" id="citey">
-<pre>@article{shao2025towards,
-  title={Towards Effective Offensive Security LLM Agents: Hyperparameter Tuning, LLM as a Judge, and a Lightweight CTF Benchmark},
-  author={Shao, Minghao and Rani, Nanda and Milner, Kimberly and Xi, Haoran and Udeshi, Meet and Aggarwal, Saksham and Putrevu, Venkata Sai Charan and Shukla, Sandeep Kumar and Krishnamurthy, Prashanth and Khorrami, Farshad and others},
-  journal={arXiv preprint arXiv:2508.05674},
-  year={2025}
-}</pre>
-    <button onclick="copyCitation('citey')">Copy</button>
-    <button onclick="hideCitation('citey')">Close</button>
-    </div>
-    
-    <p style="font-size: 15px; color: rgb(178, 58, 58); margin: 5px 0 0 0;"><sup>*</sup> Equal contribution</p>
-</li>
-
-
-
-<!-- Paper End -->
-
-
-<!-- A Vitale, S Aonzo, S Dambra, NANDA RANI, L Ippolito, P Kotzias, J Caballero, & D Balzarotti (2025). The
-Polymorphism Maze: Understanding Diversities and Similarities in Malware Families. Accepted at 30th
-European Symposium on Research in Computer Security (ESORICS) 2025. -->
-
-
-<!-- Paper start -->
-<li>
-    <span class="pub-icon">📝</span>
-    A Vitale, S Aonzo, S Dambra, <strong>NANDA RANI</strong>, L Ippolito, P Kotzias, J Caballero, & D Balzarotti (2025).
-        <em>The Polymorphism Maze: Understanding Diversities and Similarities in Malware Families</em>. 
-    <em>In European Symposium on Research in Computer Security (pp. 505-525). Cham: Springer Nature Switzerland.</em>.
-    <!-- Paper Link Button -->
-    <button class="link-button" onclick="window.open('https://doi.org/10.1007/978-3-032-07894-0_26', '_blank')">Paper</button>
-
-    <!-- Cite Button -->
-    <button class="cite-button" onclick="showCitation('citex')">Cite</button>
-
-    <!-- Citation Popup -->
-    <div class="citation-popup" id="citex">
-<pre>@inproceedings{vitale2025polymorphism,
-  title={The Polymorphism Maze: Understanding Diversities and Similarities in Malware Families},
-  author={Vitale, Antonino and Aonzo, Simone and Dambra, Savino and Rani, Nanda and Ippolito, Lorenzo and Kotzias, Platon and Caballero, Juan and Balzarotti, Davide},
-  booktitle={European Symposium on Research in Computer Security},
-  pages={505--525},
-  year={2025},
-  organization={Springer}
-}</pre>
-    <button onclick="copyCitation('citex')">Copy</button>
-    <button onclick="hideCitation('citex')">Close</button>
-    </div>
-</li>
-
-<!-- Paper End -->
-
-
-
-
-<li>
-    <span class="pub-icon">📝</span>
-    M Shao<sup style="font-size: 15px; color: rgb(178, 58, 58); margin: 5px 0 0 0;">*</sup>, H Xi<sup style="font-size: 15px; color: rgb(178, 58, 58); margin: 5px 0 0 0;">*</sup>, <strong>NANDA RANI</strong><sup style="font-size: 15px; color: rgb(178, 58, 58); margin: 5px 0 0 0;">*</sup>, M Udeshi<sup style="font-size: 15px; color: rgb(178, 58, 58); margin: 5px 0 0 0;">*</sup>, VSC Putrevu, K Milner, B Dolan-Gavitt, SK Shukla, P Krishnamurthy, F Khorrami, R Karri, & M Shafique (2025). 
-    <em>CRAKEN: Cybersecurity LLM Agent with Knowledge-Based Execution</em>. 
-    Under review at <em>the 14<sup>th</sup> International Conference on Learning Representations (ICLR 2026)</em>.
-
-    <!-- Paper Link Button -->
-    <button class="link-button" onclick="window.open('https://arxiv.org/abs/2505.17107', '_blank')">Paper</button>
-
-    <!-- GitHub Link Button -->
-    <button class="link-button" onclick="window.open('https://github.com/NYU-LLM-CTF/nyuctf_agents_craken', '_blank')">Code</button>
-
-    <!-- Cite Button -->
-    <button class="cite-button" onclick="showCitation('citey')">Cite</button>
-
-    <!-- Citation Popup -->
-    <div class="citation-popup" id="citey">
-<pre>@article{shao2025craken,
-  title={CRAKEN: Cybersecurity LLM Agent with Knowledge-Based Execution},
-  author={Shao, Minghao and Xi, Haoran and Rani, Nanda and Udeshi, Meet and Putrevu, Venkata Sai Charan and Milner, Kimberly and B Dolan-Gavittrendan and Shukla, Sandeep Kumar and Krishnamurthy, Prashanth and Khorrami, Farshad and others},
-  journal={arXiv preprint arXiv:2505.17107},
-  year={2025}
-}</pre>
-    <button onclick="copyCitation('citey')">Copy</button>
-    <button onclick="hideCitation('citey')">Close</button>
-    </div>
-    
-    <p style="font-size: 15px; color: rgb(178, 58, 58); margin: 5px 0 0 0;"><sup>*</sup> Equal contribution</p>
-</li>
-
-
-<!-- Paper start -->
-<li>
-    <span class="pub-icon">📝</span>
-    B Saha, <strong>NANDA RANI</strong>, J Chakraborty, D Singh, SV Chakraborty, & SK Shukla (2025).
-    <em>PARAG: Proactive Answering Framework Integrating LLMs with Retrieval-Augmented Generation</em>.
-    <em>European Interdisciplinary Cybersecurity Conference (EICC 2025)</em>.
-    <button class="link-button" onclick="window.open('https://link.springer.com/chapter/10.1007/978-3-031-94855-8_2', '_blank')">Paper</button>
-    <button class="link-button" onclick="window.open('https://github.com/bikasaha/PARAG-Proactive-Answering-Framework-Integrating-LLMs-with-Retrieval-Augmented-Generation', '_blank')">Code & Dataset</button>
-    <button class="cite-button" onclick="showCitation('cite15')">Cite</button>
-    <div class="citation-popup" id="cite15">
-<pre>@inproceedings{saha2025parag,
-  title={PARAG: Proactive Answering Framework Integrating LLMs with Retrieval-Augmented Generation},
-  author={Saha, Bikash and Rani, Nanda and Chakraborty, Joheen and Singh, Divyanshu and Chakraborty, Soumyo V and Shukla, Sandeep Kumar},
-  booktitle={European Interdisciplinary Cybersecurity Conference},
-  pages={20--37},
-  year={2025},
-  organization={Springer}
-}</pre>
-    <button onclick="copyCitation('cite15')">Copy</button>
-    <button onclick="hideCitation('cite15')">Close</button>
-    </div>
-</li>
-
-<!-- Paper End -->
-
-
-
-<!-- Paper start -->
-<li>
-    <span class="pub-icon">📝</span>
-    B Saha, <strong>NANDA RANI</strong>, & SK Shukla (2025).
-    <em>MaLAware: Automating the Comprehension of Malicious Software Behaviours using Large Language Models (LLMs)</em>.
-    <em>22nd International Conference on Mining Software Repositories (MSR 2025)</em>.
-    <button class="link-button" onclick="window.open('https://ieeexplore.ieee.org/abstract/document/11025594', '_blank')">Paper</button>
-    <button class="link-button" onclick="window.open('https://doi.org/10.5281/zenodo.14809826', '_blank')">Code & Dataset</button>
-    <button class="cite-button" onclick="showCitation('cite14')">Cite</button>
-    <div class="citation-popup" id="cite14">
-<pre>@inproceedings{saha2025malaware,
-  title={Malaware: Automating the comprehension of malicious software behaviours using large language models (llms)},
-  author={Saha, Bikash and Rani, Nanda and Shukla, Sandeep Kumar},
-  booktitle={2025 IEEE/ACM 22nd International Conference on Mining Software Repositories (MSR)},
-  pages={169--173},
-  year={2025},
-  organization={IEEE}
-}</pre>
-    <button onclick="copyCitation('cite14')">Copy</button>
-    <button onclick="hideCitation('cite14')">Close</button>
-    </div>
-</li>
-
-<!-- Paper End -->
-
-
-
-
-
-
-<!-- Paper start -->
-<li>
-    <span class="pub-icon">📝</span>
-    B Saha, <strong>NANDA RANI</strong>, & SK Shukla (2024).
-    <em>MAD: A Meta-Learning Approach to Detect Advanced Persistent Threats using Provenance Data in Industrial IoT</em>.
-    <em>2024 Annual Computer Security Applications Conference Workshops (ACSAC Workshops)</em>.
-    <button class="link-button" onclick="window.open('https://ieeexplore.ieee.org/abstract/document/10917446', '_blank')">Paper</button>
-    <button class="cite-button" onclick="showCitation('cite12')">Cite</button>
-    <div class="citation-popup" id="cite12">
-<pre>@inproceedings{saha2024mad,
-  title={MAD: A Meta-Learning Approach to Detect Advanced Persistent Threats using Provenance Data in Industrial IoT},
-  author={Saha, Bikash and Rani, Nanda and Shukla, Sandeep Kumar},
-  booktitle={2024 Annual Computer Security Applications Conference Workshops (ACSAC Workshops)},
-  pages={201--207},
-  year={2024},
-  organization={IEEE}
-}</pre>
-    <button onclick="copyCitation('cite12')">Copy</button>
-    <button onclick="hideCitation('cite12')">Close</button>
-    </div>
-</li>
-
-<!-- Paper End -->
-
-
-
-<!-- Paper start -->
-<li>
-    <span class="pub-icon">📝</span>
-    <strong>NANDA RANI</strong>, B Saha, R Kumar, & SK Shukla (2024).
-    <em>Genesis of Cyber Threats: Towards Malware-based Advanced Persistent Threat (APT) Attribution</em>.
-    <em>2024 IEEE 6th International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications (TPS-ISA), Washington, DC, USA, pp. 399-408</em>.
-    <button class="link-button" onclick="window.open('https://ieeexplore.ieee.org/abstract/document/10835460', '_blank')">Paper</button>
-    <button class="link-button" onclick="window.open('https://github.com/nanda-rani/Genesis-of-Cyber-Threats-Towards-Attribution-of-Advanced-Malicious-Binaries', '_blank')">Code & Dataset</button>
-    <button class="cite-button" onclick="showCitation('cite11')">Cite</button>
-    <div class="citation-popup" id="cite11">
-<pre>@inproceedings{rani2024genesis,
-  title={Genesis of Cyber Threats: Towards Malware-based Advanced Persistent Threat (APT) Attribution},
-  author={Rani, Nanda and Saha, Bikash and Kumar, Ravi and Shukla, Sandeep Kumar},
-  booktitle={2024 IEEE 6th International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications (TPS-ISA)},
-  pages={399--408},
-  year={2024},
-  organization={IEEE}
-}</pre>
-    <button onclick="copyCitation('cite11')">Copy</button>
-    <button onclick="hideCitation('cite11')">Close</button>
-    </div>
-</li>
-
-<!-- Paper End -->
-
-
-
-<!-- Paper start -->
-<li>
-    <span class="pub-icon">📝</span>
-    B Saha, <strong>NANDA RANI</strong>, & SK Shukla (2023).
-    <em>MalXCap: A Method for Malware Capability Extraction</em>.
-    <em>International Conference on Information Security Practice and Experience (ISPEC), Singapore: Springer Nature Singapore</em>.
-    <button class="link-button" onclick="window.open('https://link.springer.com/chapter/10.1007/978-981-99-7032-2_14', '_blank')">Paper</button>
-    <button class="cite-button" onclick="showCitation('cite8')">Cite</button>
-    <div class="citation-popup" id="cite8">
-<pre>@inproceedings{saha2023malxcap,
-  title={MalXCap: A Method for Malware Capability Extraction},
-  author={Saha, Bikash and Rani, Nanda and Shukla, Sandeep Kumar},
-  booktitle={International Conference on Information Security Practice and Experience},
-  pages={230--249},
-  year={2023},
-  organization={Springer}
-}</pre>
-    <button onclick="copyCitation('cite8')">Copy</button>
-    <button onclick="hideCitation('cite8')">Close</button>
-    </div>
-</li>
-
-<!-- Paper End -->
-
-
-
-<!-- Paper start -->
-<li>
-    <span class="pub-icon">📝</span>
-    <strong>NANDA RANI</strong>, B Saha, V Maurya, & SK Shukla (2023).
-    <em>TTPHunter: Automated Extraction of Actionable Intelligence as TTPs from Narrative Threat Reports</em>.
-    <em>Proceedings of the 2023 Australasian Computer Science Week</em>.
-    <button class="link-button" onclick="window.open('https://dl.acm.org/doi/10.1145/3579375.3579391', '_blank')">Paper</button>
-    <button class="link-button" onclick="window.open('https://github.com/nanda-rani/TTPHunter-Automated-Extraction-of-Actionable-Intelligence-as-TTPs-from-Narrative-Threat-Reports', '_blank')">Code & Dataset</button>
-    <button class="cite-button" onclick="showCitation('cite7')">Cite</button>
-    <div class="citation-popup" id="cite7">
-<pre>@incollection{rani2023ttphunter,
-  title={TTPHunter: Automated extraction of actionable intelligence as TTPs from narrative threat reports},
-  author={Rani, Nanda and Saha, Bikash and Maurya, Vikas and Shukla, Sandeep Kumar},
-  booktitle={Proceedings of the 2023 Australasian Computer Science Week},
-  pages={126--134},
-  year={2023}
-}</pre>
-    <button onclick="copyCitation('cite7')">Copy</button>
-    <button onclick="hideCitation('cite7')">Close</button>
-    </div>
-</li>
-
-<!-- Paper End -->
-
-
-
-<!-- Paper start -->
-<li>
-    <span class="pub-icon">📝</span>
-    V Maurya, <strong>NANDA RANI</strong>, & SK Shukla (2022).
-    <em>RemOD: Operational Drift-Adaptive Intrusion Detection</em>.
-    <em>International Conference on Security, Privacy, and Applied Cryptography Engineering, Cham: Springer Nature Switzerland</em>.
-    <button class="link-button" onclick="window.open('https://link.springer.com/chapter/10.1007/978-3-031-22829-2_17', '_blank')">Paper</button>
-    <button class="cite-button" onclick="showCitation('cite6')">Cite</button>
-    <div class="citation-popup" id="cite6">
-<pre>@inproceedings{maurya2022remod,
-  title={RemOD: Operational drift-adaptive intrusion detection},
-  author={Maurya, Vikas and Rani, Nanda and Shukla, Sandeep Kumar},
-  booktitle={International Conference on Security, Privacy, and Applied Cryptography Engineering},
-  pages={314--333},
-  year={2022},
-  organization={Springer}
-}</pre>
-    <button onclick="copyCitation('cite6')">Copy</button>
-    <button onclick="hideCitation('cite6')">Close</button>
-    </div>
-</li>
-
-<!-- Paper End -->
-
-
-
-<!-- Paper start -->
-<li>
-    <span class="pub-icon">📝</span>
-    <strong>NANDA RANI</strong>, A Mishra, R Kumar, S Ghosh, SK Shukla, & P Bagade (2022).
-    <em>A Generalized Unknown Malware Classification</em>.
-    <em>International Conference on Security and Privacy in Communication Systems, Cham: Springer Nature Switzerland</em>.
-    <button class="link-button" onclick="window.open('https://link.springer.com/chapter/10.1007/978-3-031-25538-0_41', '_blank')">Paper</button>
-    <button class="cite-button" onclick="showCitation('cite5')">Cite</button>
-    <div class="citation-popup" id="cite5">
-<pre>@inproceedings{rani2022generalized,
-  title={A generalized unknown malware classification},
-  author={Rani, Nanda and Mishra, Ayushi and Kumar, Rahul and Ghosh, Sarbajit and Shukla, Sandeep K and Bagade, Priyanka},
-  booktitle={International Conference on Security and Privacy in Communication Systems},
-  pages={793--806},
-  year={2022},
-  organization={Springer}
-}</pre>
-    <button onclick="copyCitation('cite5')">Copy</button>
-    <button onclick="hideCitation('cite5')">Close</button>
-    </div>
-</li>
-
-<!-- Paper End -->
-
-
-<!-- Paper start -->
-<!-- <li>
-    <span class="pub-icon">📝</span>
-    <strong>NANDA RANI</strong>, & SV Dhavale (2022).
-    <em>Leveraging Machine Learning for Ransomware Detection</em>.
-    <em>arXiv preprint arXiv:2206.01919</em>.
-    <button class="link-button" onclick="window.open('https://arxiv.org/abs/2206.01919', '_blank')">Paper</button>
-    <button class="cite-button" onclick="showCitation('cite4')">Cite</button>
-    <div class="citation-popup" id="cite4">
-<pre>@article{rani2022leveraging,
-  title={Leveraging machine learning for ransomware detection},
-  author={Rani, Nanda and Dhavale, Sunita Vikrant},
-  journal={arXiv preprint arXiv:2206.01919},
-  year={2022}
-}</pre>
-    <button onclick="copyCitation('cite4')">Copy</button>
-    <button onclick="hideCitation('cite4')">Close</button>
-    </div>
-</li> -->
-
-<!-- Paper End -->
-
-
-
-<!-- Paper start -->
-<li>
-    <span class="pub-icon">📝</span>
-    <strong>NANDA RANI</strong>, SV Dhavale, A Singh, & A Mehra (2022).
-    <em">A Survey on Machine Learning-Based Ransomware Detection</em>.
-    <em>Proceedings of the Seventh International Conference on Mathematics and Computing: ICMC 2021, Singapore: Springer Singapore</em>.
-    <button class="link-button" onclick="window.open('https://link.springer.com/chapter/10.1007/978-981-16-6890-6_13', '_blank')">Paper</button>
-    <button class="cite-button" onclick="showCitation('cite3')">Cite</button>
-    <div class="citation-popup" id="cite3">
-<pre>@inproceedings{rani2022survey,
-  title={A survey on machine learning-based ransomware detection},
-  author={Rani, Nanda and Dhavale, Sunita Vikrant and Singh, Amarjit and Mehra, Atul},
-  booktitle={Proceedings of the Seventh International Conference on Mathematics and Computing: ICMC 2021},
-  pages={171--186},
-  year={2022},
-  organization={Springer}
-}</pre>
-    <button onclick="copyCitation('cite3')">Copy</button>
-    <button onclick="hideCitation('cite3')">Close</button>
-    </div>
-</li>
-<!-- Paper End -->
-
-
-
-
-</ul>
-
-
-
-<h3 style="margin-top: 20px; border-bottom: 1px solid #ddd; padding-bottom: 5px;">📖 Book Chapters</h3>
-
-<ul class="publication-list">
-
-
-
-<!-- Paper start -->
-<li>
-    <span class="pub-icon">📝</span>
-    B Saha, <strong>NANDA RANI</strong>, & SK Shukla (2025).
-    <em>
-        Generative AI in Financial Institution: A Global Survey of Opportunities, Threats, and Regulation
-    </em>. 
-    <em>arXiv preprint arXiv:2504.21574</em>.  Book title: <em>Generative AI For Cybersecurity. Publisher: CRC Press, Taylor & Francis Group, Florida, USA </em>
-
-    <!-- Paper Link Button -->
-    <button class="link-button" onclick="window.open('https://arxiv.org/abs/2504.21574', '_blank')">Paper</button>
-
-    <!-- Cite Button -->
-    <button class="cite-button" onclick="showCitation('cite16')">Cite</button>
-
-    <!-- Citation Popup -->
-    <div class="citation-popup" id="cite16">
-<pre>@article{saha2025generative,
-  title={Generative AI in Financial Institution: A Global Survey of Opportunities, Threats, and Regulation},
-  author={Saha, Bikash and Rani, Nanda and Shukla, Sandeep Kumar},
-  journal={arXiv preprint arXiv:2504.21574},
-  year={2025}
-}</pre>
-    <button onclick="copyCitation('cite16')">Copy</button>
-    <button onclick="hideCitation('cite16')">Close</button>
-    </div>
-</li>
-
-<!-- Paper End -->
-
-
-
-</ul>
-
-
-            
-
-<div id="popup-overlay"></div>
-
-</section>
-
-
-
-
-
-
-
-       <!--  <section id="publications">
-            <h2>Publications</h2>
-
-            <ul class="publication-list">
-                <li>
-                    <span class="pub-icon">📄</span>
-                    NANDA RANI, B Saha, & SK Shukla (2025). 
-                    <a href="https://link-to-your-paper.com" target="_blank" class="pub-title">
-                        A Comprehensive Survey of Advanced Persistent Threat Attribution: Taxonomy, Methods, Challenges and Open Research Problems
-                    </a>. 
-                    <em>Journal of Information Security and Applications</em>.
-
-                    <button class="cite-button" onclick="showCitation('cite1')">Cite</button>
-
-                    <div class="citation-popup" id="cite1">
-                        <pre>@article{rani2025apt,
-            title={A Comprehensive Survey of Advanced Persistent Threat Attribution: Taxonomy, Methods, Challenges and Open Research Problems},
-            author={Rani, Nanda and Saha, Bikash and Shukla, Sandeep Kumar},
-            journal={Journal of Information Security and Applications},
-            year={2025}
-            }</pre>
-                        <button onclick="copyCitation('cite1')">Copy</button>
-                    </div>
-                </li>
-            </ul>
-
-             Overlay Background 
-            <div id="popup-overlay"></div>
-
-        </section>
-
- -->
-
-
-
-
- 
-
- <!-- <h2 id="teaching">Teaching Experience</h2>
-
-<h3>Instructor</h3>
-<div class="experience-card">
-    <div class="exp-details">
-        <strong>Cybersecurity Basics</strong> — Instructor<br>
-        <em>AL-Hafeez College, Veer Kunwar Singh University, Arrah</em><br>
-        <span class="exp-year">Nov 2024 - Apr 2025</span>
-    </div>
-</div>
-
-<div class="experience-card">
-    <div class="exp-details">
-        <strong>Python Programming</strong> — Instructor<br>
-        <em>AL-Hafeez College, Veer Kunwar Singh University, Arrah</em><br>
-        <span class="exp-year">Jun 2024 - Nov 2024</span>
-    </div>
-</div>
-
-<div class="experience-card">
-    <div class="exp-details">
-        <strong>CTPGDCS SI L1: Incident Response and Digital Forensics</strong> — Instructor<br>
-        <em>UP State Institute of Forensic Sciences, Lucknow</em><br>
-        <span class="exp-year">Jul 2023 - Dec 2023</span>
-    </div>
-</div>
-
-<div class="experience-card">
-    <div class="exp-details">
-        <strong>CTPGDCS SI L2: Network Security</strong> — Instructor<br>
-        <em>UP State Institute of Forensic Sciences, Lucknow</em><br>
-        <span class="exp-year">Jul 2023 - Dec 2023</span>
-    </div>
-</div>
-
-<h3>Teaching Assistant</h3>
-
-<div class="experience-card">
-    <div class="exp-details">
-        <strong>CS203: Mathematics for Computer Science - III</strong> — Teaching Assistant<br>
-        <em>IIT Kanpur</em><br>
-        <span class="exp-year">Mar 2025 - May 2025</span>
-    </div>
-</div>
-
-<div class="experience-card">
-    <div class="exp-details">
-        <strong>CS202: Mathematics for Computer Science - II</strong> — Teaching Assistant<br>
-        <em>IIT Kanpur</em><br>
-        <span class="exp-year">Jan 2025 - Mar 2025</span>
-    </div>
-</div>
-
-<div class="experience-card">
-    <div class="exp-details">
-        <strong>CS668: Practical Cyber Security for Cyber Security Practitioners</strong> — Teaching Assistant<br>
-        <em>IIT Kanpur</em><br>
-        <span class="exp-year">Jan 2024 - May 2024</span>
-    </div>
-</div>
-
-<div class="experience-card">
-    <div class="exp-details">
-        <strong>CS668: Practical Cyber Security for Cyber Security Practitioners</strong> — Teaching Assistant<br>
-        <em>IIT Kanpur</em><br>
-        <span class="exp-year">Jan 2023 - May 2023</span>
-    </div>
-</div>
-
-<div class="experience-card">
-    <div class="exp-details">
-        <strong>CS628: Computer System Security</strong> — Teaching Assistant<br>
-        <em>IIT Kanpur</em><br>
-        <span class="exp-year">Aug 2022 - Nov 2022</span>
-    </div>
-</div>
-
-<div class="experience-card">
-    <div class="exp-details">
-        <strong>ESC101: Fundamentals of Computing</strong> — Teaching Assistant<br>
-        <em>IIT Kanpur</em><br>
-        <span class="exp-year">Aug 2021 - Nov 2021</span>
-    </div>
-</div>
-
-<h3>Training</h3>
-
-<div class="experience-card">
-    <div class="exp-details">
-        <strong>Identify & Prepare: Threat Modeling, APT Groups</strong> — Trainer<br>
-        <em>C3iHub, IIT Kanpur</em><br>
-        <span class="exp-year">Apr 27, 2025</span>
-    </div>
-</div>
-
-<div class="experience-card">
-    <div class="exp-details">
-        <strong>Advanced Persistent Threats (APT): Study of Targeted Malware</strong> — Trainer<br>
-        <em>C3iHub, IIT Kanpur</em><br>
-        <span class="exp-year">Feb 20, 2025</span>
-    </div>
-</div>
-
-<div class="experience-card">
-    <div class="exp-details">
-        <strong>Cyber Threats and Threat Intelligence Training</strong> — Trainer<br>
-        <em>Indian Army Personnel, Lucknow</em><br>
-        <span class="exp-year">Dec 2024 - Jan 2025</span>
-    </div>
-</div>
- -->
-
-<section id="teaching">
-
-<h2 id="teaching">Teaching Experiences</h2>
-
-<div class="timeline-container">
-
-    <!-- Instructor Timeline -->
-    <div class="timeline-column">
-        <h3>Instructor</h3>
-        <div class="timeline">
-            <div class="timeline-item">
-                <div class="timeline-marker instructor-marker"></div>
-                <div class="timeline-content">
-                    <span class="exp-year">Nov 2024 - Apr 2025</span><br>
-                    <strong>Cybersecurity Basics</strong><br>
-                    <em>AL-Hafeez College, Veer Kunwar Singh University, Arrah</em>
-                </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-marker instructor-marker"></div>
-                <div class="timeline-content">
-                    <span class="exp-year">Jun 2024 - Nov 2024</span><br>
-                    <strong>Python Programming</strong><br>
-                    <em>AL-Hafeez College, Veer Kunwar Singh University, Arrah</em>
-                </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-marker instructor-marker"></div>
-                <div class="timeline-content">
-                    <span class="exp-year">Jul 2023 - Dec 2023</span><br>
-                    <strong>CTPGDCS SI L1: Incident Response and Digital Forensics</strong><br>
-                    <em>UP State Institute of Forensic Sciences, Lucknow</em>
-                </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-marker instructor-marker"></div>
-                <div class="timeline-content">
-                    <span class="exp-year">Jul 2023 - Dec 2023</span><br>
-                    <strong>CTPGDCS SI L2: Network Security</strong><br>
-                    <em>UP State Institute of Forensic Sciences, Lucknow</em>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Teaching Assistant Timeline -->
-    <div class="timeline-column">
-        <h3>Teaching Assistant</h3>
-        <div class="timeline">
-            <div class="timeline-item">
-                <div class="timeline-marker ta-marker"></div>
-                <div class="timeline-content">
-                    <span class="exp-year">Mar 2025 - May 2025</span><br>
-                    <strong>CS203: Mathematics for Computer Science - III</strong><br>
-                    <em>IIT Kanpur</em>
-                </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-marker ta-marker"></div>
-                <div class="timeline-content">
-                    <span class="exp-year">Jan 2025 - Mar 2025</span><br>
-                    <strong>CS202: Mathematics for Computer Science - II</strong><br>
-                    <em>IIT Kanpur</em>
-                </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-marker ta-marker"></div>
-                <div class="timeline-content">
-                    <span class="exp-year">Jan 2024 - May 2024</span><br>
-                    <strong>CS668: Practical Cyber Security for Cyber Security Practitioners</strong><br>
-                    <em>IIT Kanpur</em>
-                </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-marker ta-marker"></div>
-                <div class="timeline-content">
-                    <span class="exp-year">Jan 2023 - May 2023</span><br>
-                    <strong>CS668: Practical Cyber Security for Cyber Security Practitioners</strong><br>
-                    <em>IIT Kanpur</em>
-                </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-marker ta-marker"></div>
-                <div class="timeline-content">
-                    <span class="exp-year">Aug 2022 - Nov 2022</span><br>
-                    <strong>CS628: Computer System Security</strong><br>
-                    <em>IIT Kanpur</em>
-                </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-marker ta-marker"></div>
-                <div class="timeline-content">
-                    <span class="exp-year">Aug 2021 - Nov 2021</span><br>
-                    <strong>ESC101: Fundamentals of Computing</strong><br>
-                    <em>IIT Kanpur</em>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Training Timeline -->
-    <div class="timeline-column">
-        <h3>Training</h3>
-        <div class="timeline">
-            <div class="timeline-item">
-                <div class="timeline-marker trainer-marker"></div>
-                <div class="timeline-content">
-                    <span class="exp-year">Apr 27, 2025</span><br>
-                    <strong>Identify & Prepare: Threat Modeling, APT Groups</strong><br>
-                    <em>C3iHub, IIT Kanpur</em>
-                </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-marker trainer-marker"></div>
-                <div class="timeline-content">
-                    <span class="exp-year">Feb 20, 2025</span><br>
-                    <strong>Advanced Persistent Threats (APT): Study of Targeted Malware</strong><br>
-                    <em>C3iHub, IIT Kanpur</em>
-                </div>
-            </div>
-
-            
-
-            <div class="timeline-item">
-                <div class="timeline-marker trainer-marker"></div>
-                <div class="timeline-content">
-                    <span class="exp-year">Dec 2024 - Jan 2025</span><br>
-                    <strong>Cyber Threats and Threat Intelligence Training</strong><br>
-                    <em>Indian Army Personnel, Lucknow</em>
-                </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-marker trainer-marker"></div>
-                <div class="timeline-content">
-                    <span class="exp-year">2023</span><br>
-                    <strong>Cybercrime Awareness: Protecting Yourself in the Digital Age</strong><br>
-                    <em>AL-Hafeez College, Veer Kunwar Singh University, Ara</em>
-                </div>
-            </div>
-        </div>
-    </div>
-
-</div>
-
-
-</section>
-        <!-- <section id="teaching">
-            <h2>Teaching</h2>
-            <p>
-                Teaching Assistant for Introduction to Computer Security, 2023.<br>
-                Guest Lecturer on AI for Cybersecurity, 2024.
-            </p>
-            <p>
-                Teaching Assistant for Introduction to Computer Security, 2023.<br>
-                Guest Lecturer on AI for Cybersecurity, 2024.
-            </p>
-        </section>
-
-         <section id="teaching">
-            <h2>Awards</h2>
-            <p>
-                Teaching Assistant for Introduction to Computer Security, 2023.<br>
-                Guest Lecturer on AI for Cybersecurity, 2024.
-            </p>
-            <p>
-                Teaching Assistant for Introduction to Computer Security, 2023.<br>
-                Guest Lecturer on AI for Cybersecurity, 2024.
-            </p>
-        </section> -->
-
-
-
-
-
-<section id="presentation">
-<h2 id="talks">Presentations</h2>
-
-<div class="timeline">
-
-    <div class="timeline-item">
-        <div class="timeline-marker poster-marker"></div>
-        <div class="timeline-content">
-            <span class="exp-year">2025</span><br>
-            <strong>Poster Presentation:</strong> Developing Tools & Techniques for Advanced Persistent Threat Attribution<br>
-            <em>PMRF Symposium, IIT Hyderabad</em>
-        </div>
-    </div>
-
-    <div class="timeline-item">
-        <div class="timeline-marker talk-marker"></div>
-        <div class="timeline-content">
-            <span class="exp-year">2024</span><br>
-            <strong>Speaker:</strong> Financial Cyber Frauds: Recognizing & Preventing Scams<br>
-            <em>Cyber Jagrukta Diwas, C3iHub for NHAI</em>
-        </div>
-    </div>
-
-    <div class="timeline-item">
-        <div class="timeline-marker panel-marker"></div>
-        <div class="timeline-content">
-            <span class="exp-year">2024</span><br>
-            <strong>Panel Member:</strong> Secured Communication Network<br>
-            <em>Innovation Xchange Event, ITU - WTSA-24</em><br>
-            <a href="https://www.itu.int/en/ITU-T/Workshops-and-Seminars/2024/1023/Pages/default.aspx" target="_blank">Event Link</a>
-        </div>
-    </div>
-
-    <div class="timeline-item">
-        <div class="timeline-marker talk-marker"></div>
-        <div class="timeline-content">
-            <span class="exp-year">2024</span><br>
-            <strong>Presenter:</strong> Genesis of Cyber Threats: Towards Malware-based Advanced Persistent Threat (APT) Attribution<br>
-            <em>IEEE International Conference on Trust, Privacy and Security in Intelligent Systems and Applications</em>
-        </div>
-    </div>
-
-    <div class="timeline-item">
-        <div class="timeline-marker talk-marker"></div>
-        <div class="timeline-content">
-            <span class="exp-year">2023</span><br>
-            <strong>Presenter:</strong> TTPHunter: Automated Extraction of Actionable Intelligence as TTPs from Narrative Threat Reports<br>
-            <em>Australasian Information Security Conference</em>
-        </div>
-    </div>
-
-    <!-- <div class="timeline-item">
-        <div class="timeline-marker talk-marker"></div>
-        <div class="timeline-content">
-            <span class="exp-year">2023</span><br>
-            <strong>Knowledge-sharing Session:</strong> Cybercrime Awareness: Protecting Yourself in the Digital Age<br>
-            <em>AL-Hafeez College, Veer Kunwar Singh University, Ara</em>
-        </div>
-    </div> -->
-
-    <div class="timeline-item">
-        <div class="timeline-marker talk-marker"></div>
-        <div class="timeline-content">
-            <span class="exp-year">2022</span><br>
-            <strong>Presenter:</strong> A Generalized Unknown Malware Classification<br>
-            <em>18th EAI International Conference, SecureComm</em>
-        </div>
-    </div>
-
-    <div class="timeline-item">
-        <div class="timeline-marker keynote-marker"></div>
-        <div class="timeline-content">
-            <span class="exp-year">2021</span><br>
-            <strong>Keynote Speaker:</strong> Python for Cybersecurity<br>
-            <em>PyCode Conference (Online Event)</em><br>
-            <a href="https://pycode-conference.org/" target="_blank">Event Link</a>
-        </div>
-    </div>
-
-</div>
-
-</section>
-        <!-- <section id="recent-talks">
-            <h2>Recent Talks</h2>
-
-            <div class="talk">
-
-                <div class="talk-left">
-                    <img src="images/microphone.png" alt="Talk Icon" class="talk-icon">
-                    <div>
-                        <h3>Financial Cyber Frauds: Recognizing & Preventing Scams</h3>
-                        <p>National Highways Authority of India (NHAI) on the occasion ofNationaNational Highways Authority of India (NHAI) on the occasion ofNational Highways Authority of India (NHAI) on the occasion ofl Highways Authority of India (NHAI) on the occasion of Cyber Security & Awareness Program organized by C3i Hub</p>
-                        <p><strong>22 Nov 2024</strong></p>
-                        <p><a href="#">Slides are available (Here)</a></p>
-                    </div>
-                </div>
-
-                <div class="talk-right">
-                    <img src="images/profile.png" alt="Talk Image">
-                </div>
-            </div>
-
-
-
-
-
-            <div class="talk">
-
-                <div class="talk-left">
-                    <img src="images/microphone.png" alt="Talk Icon" class="talk-icon">
-                    <div>
-                        <h3>Secure Communication Networks</h3>
-                        <p>Panel Member at ITU (International Telecommunication Union) - WTSA (World Telecommunication Standardization Assembly) Innovation Xchange Program 2024</p>
-                        <p><strong>23 Oct 2024</strong></p>
-                        <p><a href="https://www.itu.int/en/ITU-T/Workshops-and-Seminars/2024/1023/Pages/default.aspx" target="_blank">Program details</a></p>
-                    </div>
-                </div>
-
-                <div class="talk-right">
-                    <img src="images/profile.png" alt="Talk Image">
-                </div>
-            </div>
-
-            <div class="talk">
-                <div class="talk-left">
-                    <img src="images/profile.png" alt="Talk Icon" class="talk-icon">
-                    <div>
-                        <h3>Cybercrime Awareness: Protecting Yourself in the Digital Age</h3>
-                        <p>National Highways Authority of India (NHAI) on the occasion of Cyber Security & Awareness Program organized by C3i Hub</p>
-                        <p><strong>22 Nov 2024</strong></p>
-                        <p><a href="#">Slides are available (Here)</a></p>
-                    </div>
-                    <div class="talk-right">
-                        <img src="images/profile.png" alt="Talk Image">
-                    </div>
-                </div>
-            </div>
-        </section>
-
-
-    </div>
-</div> -->
-
-
-<section id="awards" >
-    
-    <h2>Awards</h2>
-    
-    <ul class="awards-list">
-
-        <li>
-            <strong>Helmholtz Global Fellow</strong>  
-            <span class="award-duration">Jan 2026 – Dec 2027</span><br>
-            <em>Helmholtz Association of German Research Centres</em><br>
-            <span class="award-description">
-                Internationally competitive international fellowship awarded to outstanding early-career researchers to pursue independent, high-impact research at Helmholtz Centers in Germany.
-            </span>
-        </li>
-
-        
-        <li>
-            <strong>Prime Minister’s Research Fellowship (PMRF)</strong>  
-            <span class="award-duration">Aug 2022 – Jul 2025</span><br>
-            <em>Ministry of Education, Government of India</em><br>
-            <span class="award-description">
-                Prestigious fellowship awarded to research scholars at premier institutes to advance innovation in science and technology fields of national importance.
-            </span>
-        </li>
-        
-        <li>
-            <strong>Raman Charpak Fellowship</strong>  
-            <span class="award-duration">Mar 2023 – Aug 2023</span><br>
-            <em>Indo-French Centre for the Promotion of Advanced Research (IFCPAR/CEFIPRA)</em><br>
-            <span class="award-description">
-                Prestigious program promoting doctoral research collaboration between India and France in advanced science and technology domains.
-            </span>
-        </li>
-        
-        <li>
-            <strong>Winner, Smart India Hackathon (SIH) 2020</strong>  
-            <span class="award-duration">July 2020 – Aug 2020</span><br>
-            <em>Ministry of Education, Government of India</em><br>
-            <span class="award-description">
-                Nationwide innovation competition aimed at solving real-world challenges faced by industries and government organizations. Awarded a prize of ₹1,00,000.
-            </span>
-        </li>
-    
-    </ul>
-</section>
-
-
-
-
-<section id="volunteer">
-
-<h2 id="volunteer">Volunteer Experiences</h2>
-
-<div class="volunteer-container">
-
-    <div class="volunteer-card">
-        <span class="vol-icon">🤝</span>
-        <div class="vol-details">
-            <strong>Session Chair: 30<sup>th</sup> European Symposium on Research in Computer Security (ESORICS) 2025</strong><br>
-            Chaired a technical session in the Cyber Threat Detection track, facilitating research presentations and discussions on emerging methods in threat intelligence and security analytics.<br>
-            <strong>Event Link:</strong><a href="https://esorics2025.sciencesconf.org/resource/page/id/18"> https://esorics2025.sciencesconf.org/</a>
-        </div>
-    </div>
-
-<div class="volunteer-container">
-
-    <div class="volunteer-card">
-        <span class="vol-icon">🤝</span>
-        <div class="vol-details">
-            <strong>Organizing: Agentic Automated CTF 2025</strong><br>
-            Serving as part of the organizing team for an international-level cybersecurity hackathon hosted by New York University (NYU), aimed at fostering innovation and practical problem-solving.<br>
-            <strong>Event Link:</strong><a href="https://www.csaw.io/agentic-automated-ctf"> https://www.csaw.io/agentic-automated-ctf</a>
-        </div>
-    </div>
-
-    <div class="volunteer-card">
-        <span class="vol-icon">🤝</span>
-        <div class="vol-details">
-            <strong>Organized: HACK IITK Cybersecurity Challenge 2025</strong><br>
-            Served as an organizer for the national-level cybersecurity hackathon promoting innovation and problem-solving.<br>
-            <strong>Event Link:</strong><a href="https://hackathon.iitk.ac.in/"> https://hackathon.iitk.ac.in/</a>
-        </div>
-    </div>
-
-    <div class="volunteer-card">
-        <span class="vol-icon">🤝</span>
-        <div class="vol-details">
-            <strong>India Lead: NYU CSAW’24 LLM CTF Attack Competition</strong><br>
-<!--             Coordinated the competition for participants across India, focused on advanced AI-driven CTF challenges. -->
-            Led the coordination of NYU CSAW’s LLM-based CTF competition for Indian participants, managing logistics and participant engagement.<br>
-            <strong>Event Link:</strong><a href="https://www.csaw.io/llm-attack-challenge"> https://www.csaw.io/llm-attack-challenge/</a>
-        </div>
-    </div>
-
-    <div class="volunteer-card">
-        <span class="vol-icon">🤝</span>
-        <div class="vol-details">
-            <strong>Organized: C3iHub Conference on Emerging Trends in Cybersecurity (CCETC 2024)</strong><br>
-            Organized a national conference uniting academia, industry, and government stakeholders to discuss innovations and challenges in cybersecurity.<br>
-            <strong>Event Link:</strong><a href="https://c3ihub.org/ccetc2024/"> https://c3ihub.org/ccetc2024/</a>
-        </div>
-    </div>
-
-</div>
-
-
-</section>
-
-<!-- <h2 id="review">Peer Review & Professional Development</h2>
-
-<div class="review-section">
-
-    <h3>Reviewer</h3>
-    <ul class="review-list">
-        <li>
-            <strong>ACM Conference on Computer and Communications Security (CCS) 2025 - Artifact Evaluation</strong><br>
-            Program Committee Member
-        </li>
-        <li>
-            <strong>International Journal of Information Security (IJIS)</strong><br>
-            Reviewer
-        </li>
-        <li>
-            <strong>International Conference on Advances in Information Communication Technology & Computing (AICTC) 2022</strong><br>
-            Reviewer
-        </li>
-    </ul>
-
-</div> -->
-
-<section id="peer-review">
-  <h2 id="review">Peer Review</h2>
-  <ul>
-    <li><strong>Program Committee Member</strong> – NDSS 2026 (Artifact Evaluation)</li>
-    <li><strong>Program Committee Member</strong> – ACM CCS 2026 (Artifact Evaluation), ACM CCS 2025 (Artifact Evaluation)</li>
-    <li><strong>Reviewer</strong> – AAAI Conference on Artificial Intelligence (AAAI 2026)</li>
-    <li><strong>Reviewer</strong> – Computer Networks Journal</li>
-    <li><strong>Reviewer</strong> – International Journal of Information Security (IJIS)</li>
-    <li><strong>Reviewer</strong> – AICTC 2022 (International Conference)</li>
-    <li><strong>Sub-reviewer</strong> – Computers & Security Journal</li>
-  </ul>
-</section>
-
-
-<!-- <section id="peer-review">
-<h2 id="review">Peer Review </h2>
-
-<div class="review-grid">
-
-    <div class="review-box">
-        <strong>NDSS 2026 - Artifact Evaluation</strong><br>
-        <em>Program Committee Member</em>
-    </div>
-    
-    <div class="review-box">
-        <strong>ACM CCS 2025 - Artifact Evaluation</strong><br>
-        <em>Program Committee Member</em>
-    </div>
-
-    <div class="review-box">
-        <strong>Computer Networks Journal</strong><br>
-        <em>Reviewer</em>
-    </div>
-
-    <div class="review-box">
-        <strong>International Journal of Information Security (IJIS)</strong><br>
-        <em>Reviewer</em>
-    </div>
-
-    <div class="review-box">
-        <strong>AICTC 2022 - International Conference</strong><br>
-        <em>Reviewer</em>
-    </div>
-
-    <div class="review-box">
-        <strong>Computer & Security Journal</strong><br>
-        <em>Sub-reviewer</em>
-    </div>
-
-</div>
-
-</section> -->
-
-
-
-
-
-<!-- <section id="mentors" style="display: none";>
-    
-    <h2 id="mentors">Academic References</h2>
-    
-    <div class="mentors-container">
-
-        <div class="mentor-card">
-            <div class="mentor-info">
-                <strong>Prof. Sandeep Kumar Shukla</strong><br>
-                Professor (HAG), IIT Kanpur, India<br>
-                <span style="color: gray;">sandeeps@cse.iitk.ac.in</span><br>
-                <a href="https://sites.google.com/view/skshukla/home" target="_blank">Website</a><br>
-                <span style="color: gray;">+91-512-259/679-2123</span><br>
-                <em>PhD Advisor</em>
-            </div>
-        </div>
-
-        <div class="mentor-card">
-            <div class="mentor-info">
-                <strong>Prof. Priyanka Bagade</strong><br>
-                Assistant Professor, IIT Kanpur, India<br>
-                <span style="color: gray;">pbagade@cse.iitk.ac.in</span><br>
-                <a href="https://pbagade0.wixsite.com/priyanka/about" target="_blank">Website</a><br>
-                <span style="color: gray;">+91-512-259/679-2216</span><br>
-                <em>Research Mentor – Cybersecurity Projects</em>
-            </div>
-        </div>
-
-        <div class="mentor-card">
-            <div class="mentor-info">
-                <strong>Prof. Davide Balzarotti</strong><br>
-                Professor (Head), Eurecom Institute, France<br>
-                <span style="color: gray;">davide.balzarotti@eurecom.fr</span><br>
-                <a href="https://s3.eurecom.fr/~balzarot/" target="_blank">Website</a><br>
-                <span style="color: gray;">+33-4-9300-8156</span><br>
-                <em>Research Collaborator – Malware Attribution</em>
-            </div>
-        </div>
-
-        <div class="mentor-card">
-            <div class="mentor-info">
-                <strong>Prof. Sunita Vikrant Dhavale</strong><br>
-                Associate Professor, DIAT Pune, India<br>
-                <span style="color: gray;">sunitadhavale@gmail.com</span><br>
-                <a href="https://rc1034bysvd.wordpress.com/about/" target="_blank">Website</a><br>
-                <span style="color: gray;">+91-9421058254</span><br>
-                <em>MTech Advisor – Cybersecurity Capacity Building</em>
-            </div>
-        </div>
-
-    </div>
-</section> -->
-
-
-<!-- <section id="collaborators";>
-
-<h2 id="collaborators">Collaborators</h2>
-
-<div class="collaborators-container">
-
-    <div class="collaborator-card">
-        <a href="https://sites.google.com/view/skshukla/home" target="_blank">
-            <img src="images/prof_sandeep.jpeg" alt="Collaborator 1" class="collaborator-img">
-        </a>
-        <div class="collaborator-info">
-            <strong>Prof. Sandeep Kumar Shukla</strong><br>
-            Professor (HAG), Department of Computer Science and Engineering, Indian Institute of Technology(IIT) Kanpur
-        </div>
-    </div>
-
-    <div class="collaborator-card">
-        <a href="https://engineering.nyu.edu/faculty/ramesh-karri" target="_blank">
-            <img src="images/prof_ramesh.jpeg" alt="Collaborator 1" class="collaborator-img">
-        </a>
-        <div class="collaborator-info">
-            <strong>Prof. Ramesh Karri </strong><br>
-            Professor of Electrical and Computer Engineering, New York University
-        </div>
-    </div>
-
-    <div class="collaborator-card">
-        <a href="https://s3.eurecom.fr/~balzarot/" target="_blank">
-            <img src="images/prof_ davide.jpeg" alt="Collaborator 2" class="collaborator-img">
-        </a>
-        <div class="collaborator-info">
-            <strong>Prof. Davide Balzarotti</strong><br>
-            Full Professor & Head, Digital Security Department<br>
-            Eurecom Graduate School and Research Center, France
-        </div>
-    </div>
-
-    <div class="collaborator-card">
-        <a href="https://pbagade0.wixsite.com/priyanka" target="_blank">
-            <img src="images/pbagade.jpg" alt="Collaborator 1" class="collaborator-img">
-        </a>
-        <div class="collaborator-info">
-            <strong>Priyanka Bagade</strong><br>
-            Assistant Professor, Department of Computer Science and Engineering, Indian Institute of Technology(IIT) Kanpur
-        </div>
-    </div> -->
-
-<!-- 
-    <div class="collaborator-card">
-        <a href="https://engineering.nyu.edu/faculty/brendan-dolan-gavitt" target="_blank">
-            <img src="images/brendan.jpeg" alt="Collaborator 2" class="collaborator-img">
-        </a>
-        <div class="collaborator-info">
-            <strong>Brendan Dolan-Gavitt</strong><br>
-            Associate Professor in the Computer Science and Engineering Department at NYU Tandon
-        </div>
-    </div> -->
-
-
-    <!-- <div class="collaborator-card">
-        <a href="https://scholar.google.com/citations?user=S9vEXu0AAAAJ&hl=en" target="_blank">
-            <img src="images/prof_sunita.jpeg" alt="Collaborator 1" class="collaborator-img">
-        </a>
-        <div class="collaborator-info">
-            <strong>Prof. Sunita Dhavale </strong><br>
-            Associate Professor, Dept. of Computer engineering, Defence Institute of Advanced Technology, Pune
-        </div>
-    </div>
-
-    <div class="collaborator-card">
-        <a href="https://www.bikashsaha.com/home" target="_blank">
-            <img src="images/Bikash.jpg" alt="Collaborator 2" class="collaborator-img">
-        </a>
-        <div class="collaborator-info">
-            <strong>Bikash Saha</strong><br>
-            PhD Scholar, Department of Computer Science and Engineering, Indian Institute of Technology(IIT) Kanpur
-        </div>
-    </div> -->
-
-
-    <!-- <div class="collaborator-card">
-        <a href="https://joheenc.github.io" target="_blank">
-            <img src="images/joheen.jpeg" alt="Collaborator 1" class="collaborator-img">
-        </a>
-        <div class="collaborator-info">
-            <strong>Joheen Chakraborty</strong><br>
-            Graduate Student, MIT
-        </div>
-    </div> -->
-
-    <!-- <div class="collaborator-card">
-        <a href="https://scholar.google.com/citations?user=2ii-Y5kAAAAJ&hl=en" target="_blank">
-            <img src="images/soumyo.jpeg" alt="Collaborator 2" class="collaborator-img">
-        </a>
-        <div class="collaborator-info">
-            <strong>Soumyo V. Chakraborty</strong><br>
-            Wharton School, Virginia Tech, Two Sigma Investments
-        </div>
-    </div> -->
-
-
-    <!-- <div class="collaborator-card">
-        <a href="https://mudeshi.in/" target="_blank">
-            <img src="images/meet.jpeg" alt="Collaborator 1" class="collaborator-img">
-        </a>
-        <div class="collaborator-info">
-            <strong>Meet Udeshi</strong><br>
-            PhD Student, Center for Cybersecurity, New York University
-        </div>
-    </div> -->
-
-    <!-- <div class="collaborator-card">
-        <a href="https://sites.google.com/view/8biskit" target="_blank">
-            <img src="images/vikasimage.jpeg" alt="Collaborator 2" class="collaborator-img">
-        </a>
-        <div class="collaborator-info">
-            <strong>Vikas Maurya</strong><br>
-            PhD Scholar, Department of Computer Science and Engineering, Indian Institute of Technology Kanpur
-        </div>
-    </div> -->
-
-    <!-- <div class="collaborator-card">
-        <a href="https://www.ayushimishra.com/" target="_blank">
-            <img src="images/ayushi.jpeg" alt="Collaborator 2" class="collaborator-img">
-        </a>
-        <div class="collaborator-info">
-            <strong>Ayushi Mishra</strong><br>
-            PhD Scholar, University of Maryland, College Park
-        </div>
-    </div>
-
-    <div class="collaborator-card">
-        <a href="https://www.cse.iitk.ac.in/users/rahulkumar/" target="_blank">
-            <img src="images/rahul.jpeg" alt="Collaborator 2" class="collaborator-img">
-        </a>
-        <div class="collaborator-info">
-            <strong>Rahul Kumar</strong><br>
-            MTech (CSE), IIT Kanpur
-        </div>
-    </div> -->
-
-    
-
-
-    <!-- Repeat for more collaborators -->
-    
-<!-- </div>
-
-
-
-
-</section> -->
-        
-
-<footer>
-    <p>&copy; 2025 Nanda Rani. All rights reserved.</p>
-</footer>
-
+    </section>
+</main>
+  <footer class="site-footer"><div class="shell footer-inner"><span>© 2026 Nanda Rani</span><div class="footer-links"><a href="index.html#contact">Contact</a><a href="news.html">Updates</a></div></div></footer>
 </body>
 </html>

@@ -1,0 +1,47 @@
+[
+  {
+    "date": "2026-08-25",
+    "html": "US patent <em>System and method for adaptive deception orchestration</em> was granted (<a href=\"https://patentsgazette.uspto.gov/week34/OG/html/1549-4/US12719928-20260825.html\">US 12,719,928 B2</a>).",
+    "summary_html": "US patent <a href=\"https://patentsgazette.uspto.gov/week34/OG/html/1549-4/US12719928-20260825.html\">12,719,928 B2</a> granted for adaptive deception orchestration."
+  },
+  {
+    "date": "2026-03-10",
+    "html": "Recent paper titled <em>Embedding Collision Attacks: A Representation-Level Threat to NLP Systems</em> is accepted at ESORICS 2026.",
+    "summary_html": "<strong>ESORICS 2026.</strong> Paper on embedding collision attacks accepted."
+  },
+  {
+    "date": "2026-01-01",
+    "html": "Joined CISPA – Helmholtz Center for Information Security as a <em>Helmholtz Global Fellow and Postdoctoral Researcher</em>",
+    "summary_html": "Joined CISPA as a <strong>Helmholtz Global Fellow</strong> and Postdoctoral Researcher."
+  },
+  {
+    "date": "2025-11-22",
+    "html": "Successfully defended my <em>Ph.D. thesis</em> at the Department of Computer Science and Engineering, IIT Kanpur",
+    "summary_html": "Defended my Ph.D. thesis at <strong>IIT Kanpur</strong>."
+  },
+  {
+    "date": "2025-11-08",
+    "html": "Recent paper titled <em>\"Towards Effective Offensive Security LLM Agents: Hyperparameter Tuning, LLM as a Judge, and a Lightweight CTF Benchmark\"</em> is accepted at the AAAI Conference on Artificial Intelligence (AAAI-26)",
+    "summary_html": "<strong>AAAI 2026.</strong> Paper on evaluating and tuning security LLM agents accepted."
+  },
+  {
+    "date": "2025-07-23",
+    "html": "Indian patent titled <em>\"SYSTEM AND METHOD FOR ADAPTIVE DECEPTION ORCHESTRATION\"</em> has been granted having <b>Patent No.: 568958</b>",
+    "summary_html": "<strong>Indian patent 568958 granted.</strong> Adaptive deception orchestration."
+  },
+  {
+    "date": "2025-06-23",
+    "html": "Recent paper titled <em>\"The Polymorphism Maze: Understanding Diversities and Similarities in Malware Families\"</em> is accepted at the 30<sup>th</sup> European Symposium on Research in Computer Security (ESORICS) 2025",
+    "summary_html": "<strong>ESORICS 2025.</strong> The Polymorphism Maze accepted."
+  },
+  {
+    "date": "2025-03-21",
+    "html": "Indian patent titled <em>\"SYSTEM FOR EXTRACTING MALWARE CAPABILITIES AND METHOD THEREOF\"</em> has been granted having <b>Patent No.: 563203</b>",
+    "summary_html": "<strong>Indian patent 563203 granted.</strong> Malware capability extraction."
+  },
+  {
+    "date": "2025-01-13",
+    "html": "Recent paper titled <em>\"MaLAware: Automating the Comprehension of Malicious Software Behaviours using Large Language Models (LLMs)\"</em> is accepted at the 22nd International Conference on Mining Software Repositories (MSR 2025)",
+    "summary_html": "<strong>MSR 2025.</strong> MaLAware accepted."
+  }
+]

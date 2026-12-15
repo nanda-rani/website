@@ -1,0 +1,63 @@
+[
+  {
+    "id": "ai-cybersecurity",
+    "title": "Cyber Threat Intelligence and AI",
+    "description": "Much of my work has focused on understanding who is behind a cyberattack and how they operate. I use threat reports, malware and knowledge of adversary behavior to study threat attribution and automate the analysis of threat intelligence.",
+    "topics": [
+      "Cyber threat intelligence and attribution",
+      "Advanced persistent threat analysis",
+      "Malware analysis",
+      "Security automation"
+    ],
+    "publications": [
+      "rani2024ttpxhunter",
+      "rani2025decoding",
+      "rani2025comprehensive",
+      "rani2024genesis",
+      "saha2025malaware",
+      "rani2023ttphunter",
+      "rani2025aura",
+      "rani2024automated"
+    ],
+    "summary": "I study cyber threat attribution and the extraction of actionable intelligence from threat reports and malware."
+  },
+  {
+    "id": "ai-security",
+    "title": "AI and Security",
+    "description": "My work on language models examines both their use in security analysis and the limitations of these systems. I am interested in how to evaluate security agents and understand weaknesses in the representations used by AI models.",
+    "topics": [
+      "LLMs and cybersecurity",
+      "Evaluation of security agents",
+      "Representation-level security"
+    ],
+    "publications": [
+      "shao2025towards",
+      "shao2025craken",
+      "udeshi2025d",
+      "embedding-collision-2026",
+      "saha2025parag"
+    ],
+    "summary": "I study language-model-based security agents, their evaluation and the security of AI models."
+  },
+  {
+    "id": "systems-security",
+    "title": "Software and Systems Security",
+    "description": "I work on malware behavior, intrusion detection and cyber deception, with an interest in how these techniques apply to real computing environments, including industrial control systems. My research also considers how operational changes affect the performance of security tools.",
+    "topics": [
+      "Malware analysis",
+      "Intrusion detection",
+      "Industrial control system security",
+      "Cyber deception"
+    ],
+    "publications": [
+      "vitale2025polymorphism",
+      "saha2024mad",
+      "maurya2022remod",
+      "putrevu2024adapt",
+      "saha2023malxcap",
+      "rani2022generalized",
+      "rani2022survey"
+    ],
+    "summary": "My work includes malware analysis, intrusion detection, cyber deception and industrial control system security."
+  }
+]

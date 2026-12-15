@@ -1,0 +1,51 @@
+{
+  "name": "Nanda Rani",
+  "site_url": "https://www.nandarani.in",
+  "position": "Postdoctoral Researcher · Helmholtz Global Fellow",
+  "affiliation": "CISPA Helmholtz Center for Information Security",
+  "affiliation_url": "https://cispa.de",
+  "photo": "images/PROFILE2.png",
+  "description": "Nanda Rani — research at the intersection of artificial intelligence and cybersecurity.",
+  "bio_html": [
+    "My research lies at the intersection of artificial intelligence and cybersecurity. I develop methods to understand cyber threats, automate security analysis, and improve the security of AI and computing systems.",
+    "I completed my Ph.D. in Computer Science and Engineering at <a href=\"https://www.iitk.ac.in\">IIT Kanpur</a>, where I was a Prime Minister’s Research Fellow under <a href=\"https://sites.google.com/view/skshukla/home\">Prof. Sandeep Kumar Shukla</a>. At CISPA, I am hosted by <a href=\"https://christian-rossow.de\">Prof. Christian Rossow</a>."
+  ],
+  "background_html": [
+    "During my Ph.D., I received the Raman–Charpak Fellowship to collaborate with <a href=\"https://www.s3.eurecom.fr/~balzarot/\">Prof. Davide Balzarotti</a> at the <a href=\"https://www.eurecom.fr/en/research/networking-and-security-department\">Digital Security Department</a> of <a href=\"https://www.eurecom.fr/en\">EURECOM</a>, France. I also collaborate on research with <a href=\"https://engineering.nyu.edu/faculty/ramesh-karri\">Prof. Ramesh Karri</a>.",
+    "Before my Ph.D., I completed my Master’s in Computer Science &amp; Engineering (Cybersecurity) at the <a href=\"https://diat.ac.in/\">Defence Institute of Advanced Technology (DIAT)</a>, Pune, under the guidance of <a href=\"https://scholar.google.com/citations?user=S9vEXu0AAAAJ\">Dr. Sunita Vikrant Dhavale</a>. I worked as a Senior Software Engineer at <a href=\"https://www.persistent.com/\">Persistent Systems</a>, Pune, and as a research intern at the <a href=\"https://nciipc.gov.in/\">National Critical Information Infrastructure Protection Centre (NCIIPC)</a>, New Delhi."
+  ],
+  "address": [
+    "Joseph-von-Fraunhofer-Straße 20",
+    "Room 1.25, 44227 Dortmund",
+    "Germany"
+  ],
+  "links": [
+    {
+      "label": "Email",
+      "url": "mailto:nanda.rani@cispa.de"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/nandarani/"
+    },
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=pI7T5RQAAAAJ"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/nanda-rani"
+    }
+  ],
+  "cv": null,
+  "selected_publications": [
+    "shao2025towards",
+    "vitale2025polymorphism",
+    "rani2025comprehensive",
+    "saha2025malaware",
+    "rani2024ttpxhunter"
+  ],
+  "selected_honors": 3,
+  "photo_width": 1024,
+  "photo_height": 1024
+}
